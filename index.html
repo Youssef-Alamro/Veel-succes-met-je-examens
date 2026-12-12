@@ -1,0 +1,1584 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Examen studiegids december</title>
+<meta name="claude:search" content="Een studiewebsite voor het decemberexamen met uitleg, voorbeelden en tekeningen voor geschiedenis (de eerste middeleeuwen: Karel de Grote, standen, landbouw, Vikingen) en natuurwetenschappen (mengsels, scheidingstechnieken, krachten en beweging). Geen toets, enkel heldere uitleg met schema's, tijdlijnen en vectortekeningen. Lijkt op een geïllustreerd samenvattingsboek of leerwebsite.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#121216);--ink:light-dark(#17171c,#ececf1);--mute:light-dark(#575763,#a9a9b6);
+--line:light-dark(#e2e2ea,#2d2d36);--card:light-dark(#f5f5f8,#1b1b22);
+--h:light-dark(#9b1d33,#f2899b);--hs:light-dark(#fbeef0,#2a161b);
+--w:light-dark(#1f4fd6,#93b2ff);--ws:light-dark(#eef2fd,#151c33);
+--tip:light-dark(#fff5d6,#2b2412);--tipk:light-dark(#7a5800,#f2c75c);
+--val:light-dark(#fff0eb,#2d1813);--valk:light-dark(#b5361d,#ff9b82);
+--ok:light-dark(#e9f7ef,#14261c);--okk:light-dark(#1c7a45,#7fd6a2)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:Archivo,system-ui,sans-serif;line-height:1.08;margin:0 0 .5em}
+h1{font-size:clamp(30px,4.4vw,54px);overflow-wrap:break-word;hyphens:auto}
+.vec{position:relative;display:inline-block}.vec::before{content:"\2192";position:absolute;left:.05em;top:-.62em;font-size:.72em;line-height:1}
+h2{font-size:clamp(30px,4.6vw,50px)}
+h3{font-size:clamp(23px,2.8vw,31px);margin-top:1.6em}
+h4{font-size:19px;margin-top:1.3em}
+p{margin:0 0 .9em}
+ul,ol{margin:0 0 1em;padding-left:1.3em}
+li{margin-bottom:.3em}
+b,strong{font-weight:700}
+a{color:inherit}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+.text{max-width:72ch}
+.scroll{overflow-x:auto}
+nav.top{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+nav.top .wrap{display:flex;gap:6px;overflow-x:auto;padding:8px max(5vw,16px);max-width:none;scrollbar-width:thin}
+nav.top a{flex:none;text-decoration:none;font-weight:700;font-size:15px;padding:10px 14px;border-radius:999px;background:var(--card);min-height:44px;display:flex;align-items:center}
+nav.top a.g{color:var(--h)}nav.top a.n{color:var(--w)}
+nav.top a:focus-visible,a:focus-visible{outline:3px solid var(--w);outline-offset:2px}
+@media(max-width:899px){nav.top{position:static}}
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(20px,4vw,56px);align-items:center}
+.hero p.lead{font-size:clamp(18px,2vw,21px);color:var(--mute)}
+.hero svg{width:100%;height:auto;display:block;border-radius:22px}
+@media(max-width:820px){.hero{grid-template-columns:minmax(0,1fr)}}
+.pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.pills a{text-decoration:none;font-weight:700;padding:12px 18px;border-radius:14px;color:#fff;min-height:44px}
+.pills a.g{background:#8c1a2f}.pills a.n{background:#1d46c4}
+/* subject bands */
+.sub{color:#fff}
+.sub.g{background:#7d1629}.sub.n{background:#1a3fae}
+.sub p{color:#ffffffde;max-width:70ch}
+.chap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:12px;margin-top:22px}
+.chap a{display:block;text-decoration:none;background:#ffffff1c;border-radius:14px;padding:14px 16px;color:#fff;min-height:44px}
+.chap a b{display:block;font-family:Archivo,sans-serif;font-size:19px}
+.chap a span{font-size:15px;color:#ffffffc9}
+section.gs{--c:var(--h);--cs:var(--hs)}
+section.ws{--c:var(--w);--cs:var(--ws)}
+.kicker{color:var(--c);font-weight:700;font-size:16px;margin-bottom:6px}
+.hq{font-size:clamp(19px,2.2vw,23px);font-weight:600;color:var(--c);margin-bottom:1em}
+hr.sep{border:0;border-top:1px solid var(--line);margin:56px 0 0}
+/* boxes */
+.box{border-radius:16px;padding:16px 20px;margin:18px 0;background:var(--card)}
+.box>b.l{display:block;margin-bottom:4px;font-family:Archivo,sans-serif;font-size:15px}
+.box p:last-child,.box ul:last-child,.box ol:last-child{margin-bottom:0}
+.on{background:var(--cs)}.on>b.l{color:var(--c)}
+.tip{background:var(--tip)}.tip>b.l{color:var(--tipk)}
+.val{background:var(--val)}.val>b.l{color:var(--valk)}
+.vb{background:var(--ok)}.vb>b.l{color:var(--okk)}
+.big{font-size:clamp(19px,2.2vw,22px);line-height:1.45}
+.g2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:18px;margin:18px 0}
+.g3{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:14px;margin:18px 0}
+.g4{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:14px;margin:18px 0}
+.g2>.box,.g3>.box,.g4>.box{margin:0}
+figure{margin:22px 0}
+figure svg{width:100%;height:auto;display:block}
+figcaption{font-size:14px;color:var(--mute);margin-top:6px}
+.fig{background:var(--card);border-radius:18px;padding:14px}
+/* tables */
+table{border-collapse:collapse;width:100%;font-size:16px;margin:14px 0}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-family:Archivo,sans-serif;font-size:14px;color:var(--c);border-bottom:2px solid var(--c)}
+td b{color:var(--c)}
+/* timeline rows */
+.tl{display:flex;border-radius:12px;overflow:hidden;margin:6px 0;font-size:14px;font-weight:700;line-height:1.2}
+.tl div{padding:10px 6px;color:#fff;text-align:center;display:flex;align-items:center;justify-content:center}
+.tlx{display:flex;font-size:13px;color:var(--mute);font-weight:700}
+.tlx span{text-align:right}
+.mark{background:var(--cs);color:var(--c);font-weight:700;padding:1px 6px;border-radius:6px}
+.tag{display:inline-block;font-size:14px;font-weight:700;padding:2px 9px;border-radius:999px;background:var(--cs);color:var(--c);margin:2px 2px 2px 0}
+.steps{counter-reset:s;list-style:none;padding:0}
+.steps li{counter-increment:s;position:relative;padding-left:46px;margin-bottom:12px}
+.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:32px;height:32px;border-radius:50%;background:var(--c);color:#fff;font-weight:700;display:grid;place-items:center;font-size:15px}
+.chain{display:flex;flex-wrap:wrap;align-items:stretch;gap:8px;margin:16px 0}
+.chain div{flex:1 1 170px;background:var(--cs);border-radius:12px;padding:12px 14px;font-size:16px}
+.chain div>b:first-child{display:block;color:var(--c);font-size:14px}
+.chain i{flex:none;align-self:center;font-style:normal;font-weight:800;color:var(--c);font-size:22px}
+@media(max-width:600px){.chain i{transform:rotate(90deg);width:100%;text-align:center}}
+.bars .r{display:grid;grid-template-columns:70px minmax(0,1fr) 64px;gap:10px;align-items:center;margin:7px 0;font-size:15px}
+.bars .b{display:flex;height:26px;border-radius:7px;overflow:hidden}
+.bars .b i{display:block}
+dl.beg{display:grid;grid-template-columns:minmax(0,13em) minmax(0,1fr);gap:0;margin:14px 0}
+dl.beg dt{font-weight:700;color:var(--c);padding:9px 10px 9px 0;border-bottom:1px solid var(--line)}
+dl.beg dd{margin:0;padding:9px 0;border-bottom:1px solid var(--line)}
+@media(max-width:600px){dl.beg{grid-template-columns:minmax(0,1fr)}dl.beg dt{border:0;padding-bottom:0}}
+/* svg classes */
+.t{fill:var(--ink)}.tm{fill:var(--mute)}.tc{fill:var(--c)}.tw{fill:#fff}
+.sk{stroke:var(--ink)}.sm{stroke:var(--mute)}.sc{stroke:var(--c)}
+.fc{fill:var(--c)}.fcs{fill:var(--cs)}.fcard{fill:var(--card)}.fbg{fill:var(--bg)}
+svg text{font-family:"Source Sans 3",system-ui,sans-serif}
+.hz{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,128px),1fr));gap:12px;margin:16px 0}
+.hz div{text-align:center;font-size:15px;font-weight:600}
+.hz svg{width:92px;height:92px;display:block;margin:0 auto 4px}
+footer{background:#17171c;color:#ececf1}
+footer p{color:#c9c9d3}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:700;color:var(--mute)}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<nav class="top" aria-label="Hoofdstukken"><div class="wrap">
+<a href="#start">Start</a>
+<a class="g" href="#h0">Gesch. H0</a>
+<a class="g" href="#h1">Gesch. H1</a>
+<a class="g" href="#h2">Gesch. H2</a>
+<a class="n" href="#t1">Wet. thema 1</a>
+<a class="n" href="#t2">Wet. thema 2</a>
+<a href="#laatste">Laatste dag</a>
+</div></nav>
+
+<header class="band" id="start"><div class="wrap hero">
+<div>
+<h1>Alles wat je moet kennen voor het decemberexamen</h1>
+<p class="lead">Geschiedenis (de eerste middeleeuwen) en natuurwetenschappen (mengsels en krachten), uitgelegd in gewone taal, met tekeningen en voorbeelden uit je boek. Geen toets, gewoon leren en begrijpen.</p>
+<div class="pills">
+<a class="g" href="#gesch">Geschiedenis · p. 7–41</a>
+<a class="n" href="#wet">Wetenschappen · p. 9–96</a>
+</div>
+</div>
+<svg viewBox="0 0 640 400" role="img" aria-label="Een Vikingschip op zee naast een laboratoriumkolf met krachtpijlen">
+<defs>
+<linearGradient id="sky1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5e0f1f"/><stop offset="1" stop-color="#b8344a"/></linearGradient>
+<linearGradient id="sky2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#122f8f"/><stop offset="1" stop-color="#3a6cf0"/></linearGradient>
+<linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a1a3d"/><stop offset="1" stop-color="#140c22"/></linearGradient>
+<linearGradient id="liq" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#46d1e0"/><stop offset="1" stop-color="#1b8fc9"/></linearGradient>
+<clipPath id="hl"><rect width="320" height="400"/></clipPath>
+<clipPath id="hr"><rect x="320" width="320" height="400"/></clipPath>
+</defs>
+<g clip-path="url(#hl)">
+<rect width="320" height="400" fill="url(#sky1)"/>
+<circle cx="230" cy="120" r="46" fill="#f6c453"/>
+<circle cx="230" cy="120" r="64" fill="#f6c453" opacity=".18"/>
+<path d="M0 230 Q60 205 120 222 T240 214 T320 220 V400 H0Z" fill="#7a2034" opacity=".55"/>
+<rect y="268" width="320" height="132" fill="url(#sea)"/>
+<path d="M0 282 q20 -8 40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0" stroke="#ffffff40" stroke-width="3" fill="none"/>
+<path d="M0 330 q20 -8 40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0" stroke="#ffffff26" stroke-width="3" fill="none"/>
+<line x1="150" y1="70" x2="150" y2="258" stroke="#3a2412" stroke-width="6"/>
+<path d="M78 92 H222 Q228 160 222 214 H78 Q72 160 78 92Z" fill="#f3ead8"/>
+<path d="M102 92 H126 Q129 160 126 214 H102 Q99 160 102 92Z M150 92 H174 Q177 160 174 214 H150 Q147 160 150 92Z M198 92 H222 Q228 160 222 214 H198 Q201 160 198 92Z" fill="#c22d3d"/>
+<path d="M78 214 H222" stroke="#3a2412" stroke-width="5"/>
+<path d="M30 252 Q150 300 270 252 L286 236 Q150 276 14 236Z" fill="#6b3c1a"/>
+<path d="M30 252 Q150 300 270 252 L276 262 Q150 312 24 262Z" fill="#4a2810"/>
+<path d="M270 252 Q296 226 290 196 Q286 178 300 172 Q312 176 306 188 Q298 194 302 206 Q306 232 282 258Z" fill="#6b3c1a"/>
+<circle cx="303" cy="180" r="2.5" fill="#f6c453"/>
+<path d="M30 252 Q8 228 16 204 Q20 194 12 188" stroke="#6b3c1a" stroke-width="9" fill="none" stroke-linecap="round"/>
+<g fill="#f6c453" stroke="#6b3c1a" stroke-width="2">
+<circle cx="70" cy="256" r="9"/><circle cx="100" cy="262" r="9"/><circle cx="130" cy="265" r="9"/><circle cx="160" cy="265" r="9"/><circle cx="190" cy="263" r="9"/><circle cx="220" cy="258" r="9"/></g>
+<path d="M40 304 Q150 322 260 304" stroke="#ffffff30" stroke-width="2" fill="none"/>
+<text x="20" y="44" fill="#fff" font-size="22" font-weight="700" font-family="Archivo,sans-serif">Geschiedenis</text>
+<text x="20" y="68" fill="#ffffffcc" font-size="15">500 – 1000 · Franken en Vikingen</text>
+</g>
+<g clip-path="url(#hr)">
+<rect x="320" width="320" height="400" fill="url(#sky2)"/>
+<g stroke="#ffffff18" stroke-width="1">
+<path d="M340 0V400M380 0V400M420 0V400M460 0V400M500 0V400M540 0V400M580 0V400M620 0V400"/>
+<path d="M320 40H640M320 80H640M320 120H640M320 160H640M320 200H640M320 240H640M320 280H640M320 320H640M320 360H640"/></g>
+<rect x="320" y="352" width="320" height="48" fill="#0d2263"/>
+<ellipse cx="470" cy="352" rx="110" ry="10" fill="#0a1a4d"/>
+<path d="M446 120 V196 L380 330 Q372 350 394 350 H546 Q568 350 560 330 L494 196 V120Z" fill="#ffffff2a" stroke="#fff" stroke-width="5" stroke-linejoin="round"/>
+<path d="M413 262 H527 L560 330 Q568 350 546 350 H394 Q372 350 380 330Z" fill="url(#liq)"/>
+<path d="M436 112 H504" stroke="#fff" stroke-width="7" stroke-linecap="round"/>
+<path d="M455 140 V190" stroke="#ffffff90" stroke-width="5" stroke-linecap="round"/>
+<g fill="#ffffffb0"><circle cx="440" cy="300" r="7"/><circle cx="478" cy="318" r="5"/><circle cx="505" cy="290" r="9"/><circle cx="462" cy="280" r="4"/><circle cx="520" cy="326" r="4"/></g>
+<g stroke="#ff7a5c" stroke-width="7" stroke-linecap="round" fill="#ff7a5c">
+<path d="M560 230 H620"/><path d="M620 230 l-16 -11 v22z" stroke-width="2"/>
+<path d="M560 230 V180"/><path d="M560 172 l-11 16 h22z" stroke-width="2"/></g>
+<path d="M560 230 L612 182" stroke="#f6c453" stroke-width="7" stroke-linecap="round"/>
+<path d="M620 175 l-7 19 -13 -13z" fill="#f6c453"/>
+<path d="M620 230 L620 180 L566 180" stroke="#ffffff70" stroke-width="2" stroke-dasharray="5 5" fill="none"/>
+<circle cx="560" cy="230" r="6" fill="#fff"/>
+<text x="606" y="254" fill="#fff" font-size="16" font-weight="700">F₁</text>
+<text x="532" y="186" fill="#fff" font-size="16" font-weight="700">F₂</text>
+<text x="596" y="166" fill="#f6c453" font-size="16" font-weight="700">F<tspan font-size="11" dy="3">R</tspan></text>
+<text x="340" y="44" fill="#fff" font-size="22" font-weight="700" font-family="Archivo,sans-serif">Wetenschappen</text>
+<text x="340" y="68" fill="#ffffffcc" font-size="15">Stoffen · krachten · beweging</text>
+</g>
+<line x1="320" y1="0" x2="320" y2="400" stroke="#ffffff" stroke-width="3"/>
+</svg>
+</div></header>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+<div class="g3">
+<div class="box tip"><b class="l">Tip van je leerkracht geschiedenis</b>Blok niet alles nutteloos van buiten. Begrijp het <b>grote verhaal</b>, oefen het lezen van bronnen en kijk goed naar de <b>groene kaders</b> op het einde van elke historische vraag. <b>Vergeet je atlas niet!</b></div>
+<div class="box on" style="--c:var(--h);--cs:var(--hs)"><b class="l">Geschiedenis: wat moet je kennen?</b>H0 Aan de slag met geschiedenis (p. 7–19)<br>H1 Van koning naar keizer (p. 19–30)<br>H2 De boer en de viking (p. 31–41)</div>
+<div class="box on" style="--c:var(--w);--cs:var(--ws)"><b class="l">Wetenschappen: wat moet je kennen?</b>Thema 1 Van mengsel tot zuivere stoffen (p. 9–44)<br>Thema 2 Krachten en beweging (p. 51–96)</div>
+</div>
+<p class="text">Elk hoofdstuk hieronder volgt de volgorde van je boek. Kaders met <b>Onthoud</b> bevatten wat zeker op het examen kan komen. <b>Voorbeeld</b> toont hoe je het toepast. <b>Valkuil</b> waarschuwt voor fouten die veel leerlingen maken.</p>
+</div></section>
+
+<!-- ================= GESCHIEDENIS ================= -->
+<div class="band sub g" id="gesch"><div class="wrap">
+<h2>Geschiedenis · De eerste middeleeuwen</h2>
+<p>Het grote verhaal in één zin: na de val van het West-Romeinse Rijk (476) bouwen de Franken een groot christelijk rijk op, dat onder Karel de Grote op zijn hoogtepunt is, daarna uit elkaar valt, terwijl boeren hard werken op landbouwdomeinen van de adel en de clerus en de Vikingen Europa plunderen én handel drijven.</p>
+<div class="chap">
+<a href="#h0"><b>H0 · Aan de slag</b><span>historische vragen, bronnen, tijd, ruimte, 4 domeinen</span></a>
+<a href="#h1"><b>H1 · Van koning naar keizer</b><span>hoe werd het Frankische Rijk bestuurd?</span></a>
+<a href="#h2"><b>H2 · De boer en de viking</b><span>wat waren de kenmerken van de Frankische economie?</span></a>
+</div>
+</div></div>
+
+<section class="band gs" id="h0"><div class="wrap">
+<div class="kicker">Hoofdstuk 0 · p. 7–19</div>
+<h2>Aan de slag met geschiedenis</h2>
+<p class="hq">Hoe bestudeer je geschiedenis?</p>
+
+<div class="g2">
+<div class="text">
+<p>Op de openingsprent (Gautier de Metz, 1245) zie je een <b>ronde aarde</b>: twee mannen staan rug aan rug, en als ze vooruit stappen, komen ze elkaar aan de andere kant weer tegen. Dit <b>bewijst</b> dat geleerden in de middeleeuwen al wisten dat de aarde een bol was.</p>
+<p>Dat middeleeuwers dachten dat de aarde plat was, is dus een <b>mythe</b>. Die mythe hoort bij een groter vooroordeel: dat de middeleeuwen een "duistere" periode waren.</p>
+</div>
+<div class="box val"><b class="l">Waarom heten ze "middeleeuwen"?</b>
+<ul>
+<li><b>Petrarca</b> (Italiaanse schrijver, 14de eeuw) bedacht de term <b>"donkere eeuwen"</b> voor de periode na de val van Rome (476). Later werd die naam gebruikt voor de hele periode 500–1500.</li>
+<li>Wetenschappers uit de vroegmoderne tijd zagen die 1000 jaar als een "tussenperiode" zonder betekenis tussen de oudheid en hun eigen tijd: de <b>middel-eeuwen</b>.</li>
+<li>Maar dat klopt niet: in de middeleeuwen ontstonden de eerste <b>universiteiten</b> en werden de prachtige <b>kathedralen</b> in Vlaamse steden gebouwd.</li>
+</ul></div>
+</div>
+
+<div class="box on"><b class="l">Situering in de ruimte</b>Dit jaar bestudeer je vooral twee gebieden: het <b>Frankische Rijk</b> in <b>West-Europa</b> (opvolger van het Romeinse Rijk) en het <b>Arabische wereldrijk</b> in <b>Europa, Afrika en Azië</b> (verspreiding van de islam).</div>
+
+<h3>1 · Wat zijn historische vragen?</h3>
+<p class="text">Geschiedenis wordt geschreven door antwoorden te zoeken op <b>historische vragen</b>. Een historische vraag gaat over het verleden van mensen. Ze kan ook gaan over:</p>
+<ol class="text">
+<li>hoe we kennis over het verleden krijgen (Hoe weten we dat …?);</li>
+<li>de band tussen verleden, heden en toekomst (Waarom … vandaag nog …?);</li>
+<li>hoe het verleden wordt voorgesteld (Welk beeld …?).</li>
+</ol>
+<div class="scroll"><table class="stack">
+<thead><tr><th>Vraag</th><th>Historisch?</th><th>Waarom</th></tr></thead>
+<tbody>
+<tr><td>Wat gebeurde er op 25 december 800?</td><td><b>ja</b></td><td>gaat over het verleden van mensen (kroning van Karel de Grote)</td></tr>
+<tr><td>Hoe weten historici dat de Europese bevolking in de 14de eeuw daalde?</td><td><b>ja</b></td><td>gaat over hoe kennis over het verleden tot stand komt</td></tr>
+<tr><td>Waarom herdenkt de Vlaamse feestdag de Guldensporenslag?</td><td><b>ja</b></td><td>band tussen verleden en heden</td></tr>
+<tr><td>Waarom spreken wij Nederlands?</td><td><b>ja</b></td><td>verleden verklaart het heden</td></tr>
+<tr><td>Op welke temperatuur kookt water?</td><td>nee</td><td>natuurwetenschap, geen verleden van mensen</td></tr>
+<tr><td>Hoe is de aarde ontstaan?</td><td>twijfelgeval</td><td>verleden, maar van de natuur, niet van mensen</td></tr>
+</tbody></table></div>
+
+<h3>2 · Hoe onderzoek je historische bronnen?</h3>
+<div class="g2">
+<div class="box on"><b class="l">Verleden ≠ geschiedenis</b>
+<p><b>Verleden</b> = alles wat écht gebeurd is. Het is voorbij en verandert niet meer.</p>
+<p><b>Geschiedenis</b> = de <b>interpretatie</b> van het verleden door historici, op basis van bronnen. Geschiedenis is <b>nooit af</b>: nieuwe bronnen kunnen het beeld veranderen.</p></div>
+<div class="box on"><b class="l">De historische methode</b>Je onderzoekt bronnen kritisch met vaste vragen:
+<ol class="steps" style="margin-top:10px">
+<li>Wat voor bron is het? (bron/werk, primair/secundair, geschreven/ongeschreven)</li>
+<li>Is ze <b>bruikbaar</b>? Geeft ze info over mijn vraag?</li>
+<li>Is ze <b>betrouwbaar</b>? Wie maakte ze, wanneer, waarom, met welke mening?</li>
+<li>Wat is het <b>antwoord</b> op de historische vraag?</li>
+</ol></div>
+</div>
+
+<h4>De soorten bronnen: drie keer kiezen</h4>
+<figure class="fig"><svg viewBox="0 0 900 300" role="img" aria-label="Drie keuzes bij elke bron">
+<g font-size="17">
+<rect x="10" y="20" width="280" height="260" rx="18" class="fcs"/>
+<rect x="310" y="20" width="280" height="260" rx="18" class="fcs"/>
+<rect x="610" y="20" width="280" height="260" rx="18" class="fcs"/>
+<text x="150" y="56" text-anchor="middle" class="tc" font-weight="700" font-size="20">Bron of werk?</text>
+<text x="450" y="56" text-anchor="middle" class="tc" font-weight="700" font-size="20">Primair of secundair?</text>
+<text x="750" y="56" text-anchor="middle" class="tc" font-weight="700" font-size="20">Geschreven of niet?</text>
+<text x="30" y="96" class="t" font-weight="700">Historische bron</text>
+<text x="30" y="118" class="t">spoor uit het verleden zelf</text>
+<text x="30" y="140" class="tm">vb. medaille, munt, kroniek</text>
+<text x="30" y="190" class="t" font-weight="700">Historisch werk</text>
+<text x="30" y="212" class="t">later gemaakt door een historicus</text>
+<text x="30" y="234" class="t">op basis van bronnen</text>
+<text x="30" y="256" class="tm">vb. boek, reconstructietekening</text>
+<text x="330" y="96" class="t" font-weight="700">Primair</text>
+<text x="330" y="118" class="t">uit de periode zelf, door een</text>
+<text x="330" y="140" class="t">tijdgenoot gemaakt</text>
+<text x="330" y="190" class="t" font-weight="700">Secundair</text>
+<text x="330" y="212" class="t">later gemaakt, niet door een</text>
+<text x="330" y="234" class="t">tijdgenoot</text>
+<text x="330" y="256" class="tm">vb. Gibbon (1781) over 406</text>
+<text x="630" y="96" class="t" font-weight="700">Geschreven</text>
+<text x="630" y="118" class="t">tekst: kroniek, wet, brief, boek</text>
+<text x="630" y="166" class="t" font-weight="700">Ongeschreven</text>
+<text x="630" y="190" class="t">· materieel: munt, gebouw, troon</text>
+<text x="630" y="214" class="t">· mondeling: verhaal, lied</text>
+<text x="630" y="238" class="t">· audio/visueel: prent, foto,</text>
+<text x="630" y="260" class="t">  miniatuur, kaart</text>
+</g></svg></figure>
+
+<div class="box vb"><b class="l">Voorbeeld uit het boek: hoe staken de Germanen in 406 de Rijn over?</b>
+<p>Lang dacht men dat de Germanen over een <b>dichtgevroren Rijn</b> wandelden. Klopt dat? We bekijken de 6 bronnen.</p>
+<div class="scroll"><table class="stack">
+<thead><tr><th>Bron</th><th>Soort</th><th>Bruikbaar?</th><th>Betrouwbaar?</th></tr></thead>
+<tbody>
+<tr><td>1 Reconstructietekening van de oversteek</td><td>werk · secundair · ongeschreven (visueel)</td><td>ja</td><td><b>nee</b>: we weten niet op welke bronnen ze gebaseerd is</td></tr>
+<tr><td>2 Edward Gibbon, 1781</td><td>werk · secundair · geschreven</td><td>ja</td><td><b>nee</b>: hij <i>veronderstelt</i> dat de Rijn bevroren was, hij weet het niet zeker</td></tr>
+<tr><td>3 Romeinse medaille met brug bij Mainz (293–305)</td><td>bron · primair · ongeschreven (materieel)</td><td>nee: gaat niet over 406</td><td>–</td></tr>
+<tr><td>4 Prosper Tiro (ca. 390–465)</td><td>bron · primair · geschreven</td><td>ja</td><td><b>ja</b>: tijdgenoot, geeft de datum 31 december 406</td></tr>
+<tr><td>5 Muntvondst Escharen (570–600)</td><td>bron · primair · ongeschreven (materieel)</td><td>nee: niets over de Rijn</td><td>–</td></tr>
+<tr><td>6 Bart Van Loo, 2019</td><td>werk · secundair · geschreven</td><td>ja</td><td><b>nee</b>: baseert zich op een onbetrouwbare bron (Gibbon)</td></tr>
+</tbody></table></div>
+<p><b>Besluit:</b> de enige betrouwbare bron (4) zegt alleen <i>dat</i> ze overstaken, niet <i>hoe</i>. Er is dus <b>geen betrouwbare informatie</b> over hoe de Germanen de Rijn overstaken.</p>
+</div>
+
+<div class="box on"><b class="l">Onthoud: lessen uit dit voorbeeld</b>
+<ul>
+<li>Vragen over het verleden blijven soms <b>onbeantwoord</b> omdat er te weinig bronnen zijn.</li>
+<li><b>Primaire bronnen zijn niet altijd betrouwbaar</b> (een tijdgenoot kan liegen of overdrijven).</li>
+<li>Geschiedenis is een <b>interpretatie</b> van het verleden door de historicus op basis van verschillende bronnen.</li>
+<li>Een <b>verkeerd beeld</b> kan lang blijven bestaan, maar kan door bronnenonderzoek <b>rechtgezet</b> worden.</li>
+<li>Historici doen ook uitspraken als ze niet 100% zeker zijn, maar zeggen dan dat het een veronderstelling is.</li>
+</ul></div>
+
+<h3>3 · Een historisch referentiekader opbouwen</h3>
+<p class="text">Alles wat je bestudeert, geef je een plaats in <b>de tijd</b>, in <b>de ruimte</b> en in de <b>vier maatschappelijke domeinen</b>. Dat is je historisch referentiekader.</p>
+
+<h4>De vier maatschappelijke domeinen</h4>
+<div class="g4">
+<div class="box on"><svg viewBox="0 0 60 44" width="60" height="44" aria-hidden="true"><path d="M8 36 L6 12 L18 22 L30 6 L42 22 L54 12 L52 36Z" class="fc"/><rect x="8" y="36" width="44" height="6" class="fc"/></svg><b class="l">P · Politiek</b>macht en bestuur: wie regeert, wetten, oorlog, koning, keizer, graven.<br><span class="tm" style="color:var(--mute)">vb. Salische wet, keizerskroning</span></div>
+<div class="box on"><svg viewBox="0 0 60 44" width="60" height="44" aria-hidden="true"><circle cx="18" cy="12" r="7" class="fc"/><circle cx="42" cy="12" r="7" class="fc"/><path d="M4 42 Q4 22 18 22 Q32 22 32 42Z M28 42 Q28 22 42 22 Q56 22 56 42Z" class="fc"/></svg><b class="l">S · Sociaal</b>mensen en groepen: standen, rijk en arm, familie, ongelijkheid.<br><span style="color:var(--mute)">vb. droom over de standenmaatschappij</span></div>
+<div class="box on"><svg viewBox="0 0 60 44" width="60" height="44" aria-hidden="true"><ellipse cx="30" cy="34" rx="20" ry="6" class="fc"/><ellipse cx="30" cy="26" rx="20" ry="6" class="fc" opacity=".8"/><ellipse cx="30" cy="18" rx="20" ry="6" class="fc" opacity=".6"/></svg><b class="l">E · Economisch</b>geld, werk, landbouw, handel, productie.<br><span style="color:var(--mute)">vb. "Maart" uit het gebedenboek (boeren aan het werk)</span></div>
+<div class="box on"><svg viewBox="0 0 60 44" width="60" height="44" aria-hidden="true"><path d="M30 10 Q18 4 6 8 V38 Q18 34 30 40Z M30 10 Q42 4 54 8 V38 Q42 34 30 40Z" class="fc"/></svg><b class="l">C · Cultureel</b>geloof, kunst, wetenschap, onderwijs, taal, ideeën.<br><span style="color:var(--mute)">vb. medisch handboek van Avicenna, wereldbeeld van Gautier</span></div>
+</div>
+<div class="box tip"><b class="l">Ezelsbrug en examentip</b>Onthoud <b>SPEC</b>: Sociaal, Politiek, Economisch, Cultureel. De domeinen zijn altijd met elkaar <b>verbonden</b>: een politieke beslissing kan culturele gevolgen hebben, sociale veranderingen kunnen economische gevolgen hebben. Op het examen moet je vaak uitleggen hoe twee domeinen samenhangen (zie H1: politiek + cultureel, H2: sociaal + economisch).</div>
+
+<h4>Situeren in de tijd: de westerse tijdlijn</h4>
+<p class="text">Elke indeling van de tijd is <b>kunstmatig</b>: mensen hebben ze gemaakt, op een bepaalde plaats en tijd. Wij gebruiken de <b>christelijke jaartelling</b>: die start met de geboorte van Jezus Christus (jaar 1). Vóór Christus = <b>v.C.</b>, na Christus = <b>n.C.</b></p>
+<figure>
+<div class="tl">
+<div style="flex:1.1;background:#6d6d78">prehistorie</div>
+<div style="flex:1.2;background:#8a6a2f">oude nabije oosten</div>
+<div style="flex:1.3;background:#2f7a8a">klassieke oudheid</div>
+<div style="flex:1;background:#9b1d33">eerste middel­eeuwen</div>
+<div style="flex:1;background:#c2364f">tweede middel­eeuwen</div>
+<div style="flex:1;background:#5a4fb3">vroeg­moderne tijd</div>
+<div style="flex:.9;background:#2f5fd0">moderne tijd</div>
+<div style="flex:.9;background:#1f8a5c">heden­daagse tijd</div>
+</div>
+<div class="tlx">
+<span style="flex:1.1">3500 v.C.</span><span style="flex:1.2">800 v.C.</span><span style="flex:1.3">500</span><span style="flex:1">1000</span><span style="flex:1">1500</span><span style="flex:1">1800</span><span style="flex:.9">1945</span><span style="flex:.9">nu</span>
+</div>
+<figcaption>Niet op schaal getekend. Onthoud de scharnierjaren: 3500 v.C. · 800 v.C. · 500 · 1500 · 1800 · 1945.</figcaption>
+</figure>
+<div class="g2">
+<div class="box on"><b class="l">Onthoud de periodes</b>
+<ul>
+<li><b>Prehistorie</b>: tot 3500 v.C. (uitvinding van het schrift)</li>
+<li><b>Oude nabije oosten</b>: 3500 – 800 v.C.</li>
+<li><b>Klassieke oudheid</b>: 800 v.C. – 500 n.C. (Grieken en Romeinen)</li>
+<li><b>Middeleeuwen</b>: 500 – 1500 (eerste ME 500–1000, tweede ME 1000–1500)</li>
+<li><b>Vroegmoderne tijd</b>: 1500 – 1800</li>
+<li><b>Moderne tijd</b>: 1800 – 1945</li>
+<li><b>Hedendaagse tijd</b>: 1945 – nu</li>
+</ul></div>
+<div class="box"><b class="l">Andere tijdlijnen (bron 2 tot 5)</b>
+<ul>
+<li><b>China</b> deelt anders in: onze middeleeuwen vallen samen met de periode van de <b>Chinese keizerrijken</b>.</li>
+<li><b>Nederland</b> gebruikt "tijdvakken": onze middeleeuwen = <b>tijd van monniken en ridders</b> (500–1000) + <b>tijd van steden en staten</b> (1000–1500).</li>
+<li>De tijdlijn met <b>samenlevingsvormen</b> (nomadisch, agrarisch, industrieel, post-industrieel) beperkt zich tot het <b>economische</b> domein.</li>
+<li>De tijdlijn met <b>kunststijlen</b> (Romaans, Gotisch, Renaissance, Barok …) beperkt zich tot het <b>culturele</b> domein.</li>
+</ul></div>
+</div>
+
+<h4>Omzetten naar eeuwen</h4>
+<div class="g2">
+<div class="box on"><b class="l">De regel</b>
+<p class="big">Deel het jaartal door 100 en rond <b>naar boven</b> af.</p>
+<p>768 → 7,68 → <b>8ste eeuw</b><br>476 → 4,76 → <b>5de eeuw</b><br>1517 → 15,17 → <b>16de eeuw</b><br>800 → 8,00 → <b>8ste eeuw</b> (rond getal: blijft 8)<br>350 v.C. → 3,5 → <b>4de eeuw v.C.</b></p></div>
+<div class="box on"><b class="l">Omgekeerd: van eeuw naar jaartallen</b>
+<p>De <b>9de eeuw</b> = van <b>801</b> tot <b>900</b>.<br>De <b>15de eeuw</b> = van 1401 tot 1500.<br>De <b>5de eeuw v.C.</b> = van 500 tot 401 v.C. (vóór Christus tel je terug!)</p>
+<p>Begin van de 9de eeuw ≈ 801–833, midden ≈ 834–866, einde ≈ 867–900.</p></div>
+</div>
+<div class="box val"><b class="l">Valkuil</b>Het jaar <b>1500</b> hoort nog bij de <b>15de</b> eeuw, niet bij de 16de. Het jaar 1450 ligt in de 15de eeuw, niet de 14de: de eeuw is altijd "honderdtal + 1". Karel de Grote regeerde 768–814: dat is in de <b>8ste én 9de eeuw</b>.</div>
+
+<h4>Wanneer begonnen en eindigden de middeleeuwen? De scharnierdata</h4>
+<p class="text">Historici kiezen verschillende gebeurtenissen als begin of einde. Rond die data gebeurden veel dingen die zorgden voor <b>verandering</b>. Je boek (Epic) kiest <b>500</b> en <b>1500</b>.</p>
+<figure class="fig"><svg viewBox="0 0 900 250" role="img" aria-label="Scharnierdata begin en einde middeleeuwen">
+<rect x="40" y="112" width="820" height="14" rx="7" class="fcs"/>
+<rect x="250" y="112" width="400" height="14" class="fc"/>
+<text x="450" y="150" text-anchor="middle" class="tc" font-weight="700" font-size="18">middeleeuwen</text>
+<g font-size="15">
+<circle cx="110" cy="119" r="8" class="fc"/><text x="110" y="96" text-anchor="middle" class="t" font-weight="700">380</text>
+<text x="110" y="34" text-anchor="middle" class="t">christendom wordt</text><text x="110" y="52" text-anchor="middle" class="t">staatsgodsdienst</text><text x="110" y="70" text-anchor="middle" class="tm">(keizer Theodosius)</text>
+<circle cx="170" cy="119" r="8" class="fc"/><text x="170" y="190" text-anchor="middle" class="t" font-weight="700">410</text>
+<text x="170" y="210" text-anchor="middle" class="t">Visigoten nemen</text><text x="170" y="228" text-anchor="middle" class="t">Rome in</text>
+<circle cx="230" cy="119" r="8" class="fc"/><text x="252" y="96" text-anchor="middle" class="t" font-weight="700">476</text>
+<text x="290" y="34" text-anchor="middle" class="t">Odoaker zet de laatste</text><text x="290" y="52" text-anchor="middle" class="t">West-Romeinse keizer</text><text x="290" y="70" text-anchor="middle" class="t">Romulus Augustulus af</text>
+<circle cx="620" cy="119" r="8" class="fc"/><text x="600" y="96" text-anchor="middle" class="t" font-weight="700">1450</text>
+<text x="600" y="34" text-anchor="middle" class="t">boekdrukkunst</text><text x="600" y="52" text-anchor="middle" class="t">van Gutenberg</text>
+<circle cx="690" cy="119" r="8" class="fc"/><text x="690" y="190" text-anchor="middle" class="t" font-weight="700">1492</text>
+<text x="690" y="210" text-anchor="middle" class="t">Columbus komt</text><text x="690" y="228" text-anchor="middle" class="t">aan in Amerika</text>
+<circle cx="760" cy="119" r="8" class="fc"/><text x="775" y="96" text-anchor="middle" class="t" font-weight="700">1517</text>
+<text x="790" y="34" text-anchor="middle" class="t">Luther protesteert</text><text x="790" y="52" text-anchor="middle" class="t">tegen de Kerk</text><text x="790" y="70" text-anchor="middle" class="tm">(begin protestantisme)</text>
+<text x="250" y="150" text-anchor="middle" class="tm">500</text><text x="650" y="150" text-anchor="middle" class="tm">1500</text>
+</g></svg></figure>
+
+<h4>Situeren in de ruimte</h4>
+<p class="text">Gebeurtenissen zijn ook <b>plaatsgebonden</b>. Gebruik deze begrippen (en je atlas!):</p>
+<div class="g3">
+<div class="box on"><b class="l">Schaal</b><b>lokaal</b>: één plaats (dorp, stad)<br><b>regionaal</b>: een streek of deel van een continent<br><b>mondiaal</b>: de hele wereld</div>
+<div class="box on"><b class="l">Soort gebied</b><b>ruraal</b> = landelijk (platteland, akkers)<br><b>stedelijk</b> = in een stad</div>
+<div class="box on"><b class="l">Soort route</b><b>maritiem</b> = over zee/water<br><b>continentaal</b> = over land</div>
+</div>
+<div class="box vb"><b class="l">Voorbeelden uit de kaarten (p. 16–18)</b>
+<ul>
+<li>De eerste mensen migreerden vanuit <b>Afrika</b> (kaart prehistorie).</li>
+<li>De Griekse kolonies lagen niet toevallig aan de <b>kust</b>: zo waren ze goed bereikbaar via water.</li>
+<li>De Germaanse stam die het huidige België bevolkte: de <b>Franken</b>.</li>
+<li>Goud, koper, barnsteen en tin werden niet alleen lokaal maar ook <b>regionaal</b> verhandeld.</li>
+<li>Het Romeinse Rijk was gericht op de <b>Middellandse Zee</b>; het Frankische Rijk meer op <b>West-Europa</b>.</li>
+</ul></div>
+<hr class="sep">
+</div></section>
+
+<section class="band gs" id="h1" style="padding-top:0"><div class="wrap">
+<div class="kicker">Hoofdstuk 1 · p. 19–30</div>
+<h2>Van koning naar keizer</h2>
+<p class="hq">Hoofdvraag: hoe werd het Frankische Rijk bestuurd?</p>
+
+<div class="g2">
+<div class="text">
+<p>Na de val van het West-Romeinse Rijk (5de eeuw) ontstonden verschillende <b>Germaanse koninkrijken</b>. Het koninkrijk van de <b>Franken</b> veroverde tussen 500 en 800 bijna alle andere. Onder <b>Karel de Grote</b> (koning van <b>768 tot 814</b>) was het rijk op het toppunt van zijn macht. In de 9de eeuw viel het uit elkaar.</p>
+<p>De openingsfoto toont de <b>troon van Karel de Grote</b> in de paleiskapel van <b>Aken</b> (Duitsland), een van zijn hoofdsteden. Karel bootste de Romeinse keizers na: hij kopieerde hun bouwstijl en liet <b>Romeinse zuilen uit Italië</b> overkomen.</p>
+</div>
+<div class="box on"><b class="l">Situering</b>
+<p><b>Tijd:</b> 768–814, in de <b>8ste en 9de eeuw</b>, in de eerste middeleeuwen.</p>
+<p><b>Ruimte:</b> het Frankische Rijk lag (deels) in het huidige <b>Frankrijk, Duitsland, België, Nederland en Italië</b> (niet in Engeland of Zweden).</p>
+<p>Het was <b>kleiner</b> dan het Romeinse Rijk, meer gericht op <b>West-Europa</b> (Rome: op de Middellandse Zee) en het omvatte ook gebieden die <b>nooit Romeins</b> waren (bv. delen van Duitsland).</p></div>
+</div>
+<div class="box"><b class="l">Wat weet je al uit vorig jaar?</b>De heerser van het Romeinse wereldrijk heette een <b>keizer</b>. In de 4de eeuw werd het <b>christendom</b> de staatsgodsdienst. De Germanen <b>namen delen van de Romeinse cultuur over</b> (ze vernietigden ze niet).</div>
+
+<h3>Deelvraag 1 · Hoe bestuurde Karel de Grote zijn rijk?</h3>
+<p class="text"><b>Probleem:</b> het rijk was heel groot en reizen ging traag. Van de ene kant naar de andere (1500 km) duurde bijna <b>twee maanden</b> (nu met de auto: twee dagen). Karel verbleef niet altijd in Aken: hij moest <b>rondreizen</b> om te weten wat er gebeurde.</p>
+
+<figure class="fig"><svg viewBox="0 0 900 390" role="img" aria-label="Schema van het bestuur van Karel de Grote">
+<g font-size="16">
+<rect x="320" y="14" width="260" height="76" rx="16" class="fc"/>
+<text x="450" y="46" text-anchor="middle" class="tw" font-weight="700" font-size="20">Karel de Grote</text>
+<text x="450" y="70" text-anchor="middle" class="tw">koning (vanaf 800 keizer)</text>
+<rect x="670" y="130" width="220" height="96" rx="16" class="fcs"/>
+<text x="780" y="160" text-anchor="middle" class="tc" font-weight="700" font-size="18">zendgraven</text>
+<text x="780" y="184" text-anchor="middle" class="t">controleurs: volgen graven</text>
+<text x="780" y="204" text-anchor="middle" class="t">en hertogen de wetten?</text>
+<rect x="250" y="160" width="400" height="76" rx="16" class="fcs"/>
+<text x="450" y="192" text-anchor="middle" class="tc" font-weight="700" font-size="18">graven en hertogen (adel)</text>
+<text x="450" y="216" text-anchor="middle" class="t">besturen in naam van de koning</text>
+<g class="fcard">
+<rect x="40" y="296" width="120" height="56" rx="12"/><rect x="180" y="296" width="120" height="56" rx="12"/><rect x="320" y="296" width="120" height="56" rx="12"/><rect x="460" y="296" width="120" height="56" rx="12"/><rect x="600" y="296" width="120" height="56" rx="12"/><rect x="740" y="296" width="120" height="56" rx="12"/></g>
+<g class="t" text-anchor="middle"><text x="100" y="329">provincie</text><text x="240" y="329">provincie</text><text x="380" y="329">provincie</text><text x="520" y="329">provincie</text><text x="660" y="329">…</text><text x="800" y="329">± 600</text></g>
+<text x="450" y="376" text-anchor="middle" class="tm">graafschappen en hertogdommen</text>
+<g class="sc" stroke-width="3" fill="none">
+<path d="M450 90 V158"/><path d="M580 60 Q780 60 780 128"/>
+<path d="M100 294 V262 H800 V294 M240 262 V294 M380 262 V294 M520 262 V294 M660 262 V294 M450 236 V262"/>
+<path d="M668 198 H662" stroke-dasharray="6 5"/>
+</g>
+<path d="M444 150 l6 10 6 -10z M774 120 l6 10 6 -10z M652 198 l10 -6 v12z" class="fc"/>
+<text x="190" y="112" class="t">kan titel en gebied</text>
+<text x="190" y="132" class="t">altijd terugnemen</text>
+<text x="10" y="40" class="tc" font-weight="700">= centralisatie</text>
+<text x="10" y="62" class="tm">bestuur vanuit één punt</text>
+</g></svg></figure>
+
+<div class="box on"><b class="l">Onthoud: 3 manieren waarop Karel graven en hertogen trouw hield</b>
+<ol>
+<li>Hij kon hun <b>titel en gebied altijd weer afnemen</b> (en iemand anders aanstellen).</li>
+<li>Hij beloonde trouwe mannen met <b>oorlogsbuit</b> (Karel voerde bijna zijn hele leven oorlog, met veel ruiterij).</li>
+<li>Hij stuurde <b>zendgraven</b> uit om hen te <b>controleren</b> (koninklijk besluit van 802).</li>
+</ol>
+<p>Het Frankische Rijk was een <b>monarchie</b>. Karels bestuur is een voorbeeld van <b>centralisatie</b>.</p></div>
+
+<div class="g2">
+<div class="box"><b class="l">Centralisatie</b>Er wordt bestuurd vanuit <b>één plaats</b> door <b>één persoon</b> of een kleine groep. Alle macht komt bij de koning samen. <br><span style="color:var(--mute)">vb. Karel de Grote met zijn zendgraven</span></div>
+<div class="box"><b class="l">Decentralisatie</b>Er wordt bestuurd vanuit <b>verschillende plaatsen</b> door <b>verschillende personen</b>. De macht ligt bij lokale heersers. <br><span style="color:var(--mute)">vb. na Karel: graven en hertogen doen hun eigen zin</span></div>
+</div>
+
+<div class="box vb"><b class="l">Bronnen bij deelvraag 1: bron of werk?</b>
+<p><b>Bron 3</b>: tekst van Chris Wickham (hedendaagse historicus, 2009) = <b>historisch werk</b>, <b>secundair</b>.<br>
+<b>Bron 4</b>: koninklijk besluit over de zendgraven (802) = <b>historische bron</b>, <b>primair</b>, geschreven.</p>
+<p><b>Wat als er geen sterke koning meer is en geen zendgraven?</b> Dan doen graven en hertogen hun eigen zin en kan het rijk uit elkaar vallen.</p></div>
+
+<h3>Deelvraag 2 · Welke relatie hadden Karel en zijn opvolgers met de Kerk?</h3>
+<div class="g2">
+<div class="text">
+<p>Het Frankische Rijk was een <b>christelijk</b> rijk. Koning en Kerk werkten heel nauw samen: het <b>politieke</b> en het <b>culturele</b> domein waren sterk verbonden.</p>
+<ul>
+<li>Vooral <b>geestelijken</b> konden lezen en schrijven (Karel zelf kon niet schrijven!). Ze <b>schreven de wetten op</b> en hielpen het rijk te besturen.</li>
+<li><b>Hoge geestelijken</b> zoals bisschoppen kregen <b>politieke functies</b>, bijvoorbeeld als zendgraaf.</li>
+<li>De koning gaf de Kerk <b>geld en bescherming</b>. Hij hielp het christendom verspreiden via <b>onderwijs</b> en de <b>bekering</b> van andere volkeren.</li>
+<li>De koning geloofde dat hij zijn <b>macht van God</b> kreeg, en de Kerk bevestigde dat. Op de miniatuur uit de bijbel van Karel de Kale zie je de <b>hand van God</b> uit de hemel komen.</li>
+</ul>
+</div>
+<figure class="fig" style="margin:0"><svg viewBox="0 0 420 330" role="img" aria-label="Verband tussen cultureel en politiek domein">
+<g font-size="15">
+<rect x="10" y="20" width="180" height="120" rx="16" class="fcs"/>
+<rect x="230" y="20" width="180" height="120" rx="16" class="fcs"/>
+<text x="100" y="50" text-anchor="middle" class="tc" font-weight="700" font-size="17">Cultureel</text>
+<text x="100" y="74" text-anchor="middle" class="t">geestelijken kunnen</text>
+<text x="100" y="94" text-anchor="middle" class="t">lezen en schrijven om</text>
+<text x="100" y="114" text-anchor="middle" class="t">de bijbel te kopiëren</text>
+<text x="320" y="50" text-anchor="middle" class="tc" font-weight="700" font-size="17">Politiek</text>
+<text x="320" y="74" text-anchor="middle" class="t">Karel gebruikt ze</text>
+<text x="320" y="94" text-anchor="middle" class="t">om wetten te schrijven</text>
+<text x="320" y="114" text-anchor="middle" class="t">en te besturen</text>
+<path d="M192 80 H226" class="sc" stroke-width="3"/><path d="M228 80 l-10 -6 v12z" class="fc"/>
+<text x="210" y="160" text-anchor="middle" class="tm">onbedoeld gevolg</text>
+<rect x="60" y="190" width="300" height="120" rx="16" class="fcs"/>
+<text x="210" y="220" text-anchor="middle" class="tc" font-weight="700" font-size="17">Economisch + politiek</text>
+<text x="210" y="246" text-anchor="middle" class="t">de Kerk krijgt in ruil</text>
+<text x="210" y="266" text-anchor="middle" class="t">geld en bescherming</text>
+<text x="210" y="286" text-anchor="middle" class="t">van de koning (bedoeld)</text>
+<path d="M320 142 V186" class="sc" stroke-width="3"/><path d="M320 188 l-6 -10 h12z" class="fc"/>
+</g></svg></figure>
+</div>
+
+<h4>De keizerskroning: 25 december 800</h4>
+<div class="g2">
+<div class="box on"><b class="l">Wat gebeurde er?</b>Op <b>kerstdag 800</b> werd Karel in <b>Rome</b> door <b>paus Leo III</b> tot <b>keizer</b> gekroond. Dit is het sterkste bewijs van de band tussen koning en Kerk.</div>
+<div class="box on"><b class="l">Waarom liet Karel zich tot keizer kronen?</b>
+<ul>
+<li>"Keizer" verwees naar het <b>Romeinse Rijk</b>: hij kon zeggen dat hij een <b>nieuwe Romeinse keizer</b> was → hogere status.</li>
+<li>Hij kreeg <b>meer macht</b> doordat de <b>paus zijn heerschappij bevestigde</b>.</li>
+</ul>
+<p style="color:var(--mute)">Niet: om over een groter rijk te regeren. Zijn rijk werd er niet groter door.</p></div>
+</div>
+<div class="box vb"><b class="l">Bronkritiek: de jaarboeken van de abdij van Lorsch (9de eeuw)</b>
+<table class="stack"><thead><tr><th>Vraag</th><th>Antwoord</th></tr></thead><tbody>
+<tr><td>Wie was de auteur?</td><td>een <b>monnik</b> (geestelijke)</td></tr>
+<tr><td>Met welk doel?</td><td>opschrijven wat er dat jaar gebeurd was</td></tr>
+<tr><td>Vond hij de kroning terecht?</td><td><b>ja</b></td></tr>
+<tr><td>Invloed van zijn beroep?</td><td>geestelijken hadden een <b>goede band</b> met Karel, dus ze <b>steunden</b> de kroning</td></tr>
+<tr><td>Overdrijving?</td><td>"Op vraag van <b>alle</b> priesters en <b>heel</b> het christelijke volk"</td></tr>
+</tbody></table>
+<p>Les: een auteur wordt bij het schrijven beïnvloed door <b>zijn eigen achtergrond</b>.</p></div>
+
+<h3>Deelvraag 3 · Waarom viel het Frankische Rijk uit elkaar?</h3>
+<p class="text">Na de dood van Karel (814) kwam het rijk snel in de problemen. Er zijn <b>twee oorzaken</b>.</p>
+
+<h4>Oorzaak 1: het Frankische erfrecht</h4>
+<p class="text">Volgens de <b>Salische wet</b> (6de eeuw) werd het bezit van een man na zijn dood <b>verdeeld tussen al zijn zonen</b>. Dochters kregen geen grondgebied.</p>
+<figure class="fig"><svg viewBox="0 0 900 360" role="img" aria-label="Stamboom van Karel de Grote en de verdeling van 843">
+<g font-size="15" text-anchor="middle">
+<rect x="350" y="10" width="200" height="56" rx="12" class="fc"/>
+<text x="450" y="36" class="tw" font-weight="700" font-size="17">Karel de Grote</text><text x="450" y="56" class="tw">748–814</text>
+<rect x="350" y="96" width="200" height="56" rx="12" class="fc"/>
+<text x="450" y="122" class="tw" font-weight="700" font-size="17">Lodewijk de Vrome</text><text x="450" y="142" class="tw">778–840 · enige zoon</text>
+<path d="M450 66 V96 M450 152 V180 H150 V206 M450 180 V206 M750 180 V206" class="sc" stroke-width="3" fill="none"/>
+<rect x="40" y="206" width="220" height="140" rx="14" class="fcs"/>
+<rect x="340" y="206" width="220" height="140" rx="14" class="fcs"/>
+<rect x="640" y="206" width="220" height="140" rx="14" class="fcs"/>
+<text x="150" y="234" class="t" font-weight="700" font-size="17">Karel de Kale</text><text x="150" y="254" class="tm">823–877</text>
+<text x="150" y="282" class="tc" font-weight="700">West-Frankische Rijk</text><text x="150" y="306" class="t">ca. 100 jaar later</text><text x="150" y="326" class="t">→ Frankrijk</text>
+<text x="450" y="234" class="t" font-weight="700" font-size="17">Lotharius</text><text x="450" y="254" class="tm">795–855 · keizer</text>
+<text x="450" y="282" class="tc" font-weight="700">Midden-Frankische Rijk</text><text x="450" y="306" class="t">later veroverd en verdeeld</text><text x="450" y="326" class="t">door de andere twee</text>
+<text x="750" y="234" class="t" font-weight="700" font-size="17">Lodewijk de Duitser</text><text x="750" y="254" class="tm">806–876</text>
+<text x="750" y="282" class="tc" font-weight="700">Oost-Frankische Rijk</text><text x="750" y="306" class="t">ca. 100 jaar later</text><text x="750" y="326" class="t">→ Duitse Rijk</text>
+<text x="700" y="140" class="tc" font-weight="700" font-size="17">843: rijk in drie gesplitst</text>
+</g></svg>
+<figcaption>Karel had maar één zoon die nog leefde, dus kon hij zijn rijk in zijn geheel doorgeven. Lodewijk de Vrome had drie zonen: in 843 werd het rijk verdeeld (Verdrag van Verdun). De broers voerden regelmatig oorlog met elkaar.</figcaption>
+</figure>
+<figure class="fig"><svg viewBox="0 0 900 260" role="img" aria-label="Schematische ligging van de drie rijken van west naar oost">
+<g font-size="16" text-anchor="middle">
+<path d="M20 40 Q140 20 290 40 L300 240 Q160 250 30 230Z" fill="#c9566b"/>
+<path d="M300 40 Q370 30 430 44 L440 240 Q370 250 300 240Z" fill="#e8a33d"/>
+<path d="M430 44 Q640 20 880 50 L870 230 Q650 260 440 240Z" fill="#4f6fd6"/>
+<text x="160" y="130" fill="#fff" font-weight="700" font-size="19">West</text><text x="160" y="154" fill="#fff">Karel de Kale</text>
+<text x="368" y="110" fill="#2b1a00" font-weight="700" font-size="19">Midden</text><text x="368" y="134" fill="#2b1a00">Lotharius</text>
+<circle cx="372" cy="70" r="6" fill="#2b1a00"/><text x="372" y="62" fill="#2b1a00" font-size="14">Aken</text>
+<circle cx="384" cy="210" r="6" fill="#2b1a00"/><text x="384" y="234" fill="#2b1a00" font-size="14">Rome</text>
+<text x="660" y="130" fill="#fff" font-weight="700" font-size="19">Oost</text><text x="660" y="154" fill="#fff">Lodewijk de Duitser</text>
+</g></svg><figcaption>Schematisch, geen echte kaart: bekijk kaart 3 in je boek of je atlas voor de echte grenzen. Het Midden-Frankische Rijk lag <b>tussen</b> de twee andere, was een smalle strook en dus <b>moeilijk te verdedigen</b>. Daarom bleef het niet bestaan.</figcaption></figure>
+
+<div class="box val"><b class="l">Valkuil: is Karel de Kale de stichter van Frankrijk?</b><b>Fout.</b> Frankrijk ontstond pas ongeveer <b>100 jaar later</b> uit het West-Frankische Rijk. Dat de splitsing van 843 de "geboorte van Frankrijk en Duitsland" is, is een betekenis die <b>historici vandaag</b> eraan geven, niet de mensen uit de 9de eeuw.</div>
+
+<h4>Oorzaak 2: de Vikingaanvallen</h4>
+<p class="text">In de 9de eeuw plunderden <b>Vikingen</b> (ook <b>Noormannen</b> genoemd, uit Scandinavië) het Frankische Rijk, bv. Dordrecht in 846. De koningen stonden <b>machteloos</b>: de aanvallen waren bliksemsnel en de koning was zelden op tijd ter plaatse. <b>Lokale graven en hertogen</b> verdedigden hun gebied beter, en daardoor groeide hún macht.</p>
+
+<div class="chain">
+<div><b>oorzaak 1</b>Frankisch erfrecht: rijk wordt opgesplitst</div><i>→</i>
+<div><b>gevolg</b>kleinzonen voeren oorlog tegen elkaar</div><i>→</i>
+<div><b>gevolg</b>macht van de koningen neemt <b>af</b></div>
+</div>
+<div class="chain">
+<div><b>oorzaak 2</b>de Vikingen vallen het rijk aan</div><i>→</i>
+<div><b>gevolg</b>koningen kunnen hun gebied niet beschermen</div><i>→</i>
+<div><b>gevolg</b>macht van graven en hertogen neemt <b>toe</b></div>
+</div>
+<div class="box on big"><b class="l">Samen leidt dat tot</b><b>decentralisatie</b>: de graven en hertogen zijn niet langer trouw aan de koning.</div>
+
+<div class="box tip"><b class="l">Valkuil + examentip: oorzaak of gevolg?</b>"De splitsing van het rijk was een <b>gevolg</b> van het Frankische erfrecht" → <b>juist</b>.<br>"De splitsing van het rijk was een <b>oorzaak</b> van de Vikingaanvallen" → <b>fout</b>: de Vikingen vielen niet aan <i>omdat</i> het rijk gesplitst was.</div>
+
+<h4>Tijdlijn H1</h4>
+<figure class="fig"><svg viewBox="0 0 900 175" role="img" aria-label="Tijdlijn 768 tot 1000">
+<rect x="30" y="78" width="840" height="10" rx="5" class="fcs"/>
+<g font-size="14" text-anchor="middle">
+<rect x="30" y="74" width="80" height="18" rx="4" class="fc"/><text x="70" y="62" class="t" font-weight="700">768–814</text><text x="70" y="44" class="t">Karel de Grote</text>
+<circle cx="60" cy="83" r="0" />
+<circle cx="70" cy="120" r="0"/>
+<path d="M66 92 V108" class="sc" stroke-width="2"/><text x="66" y="126" class="tc" font-weight="700">800</text><text x="66" y="144" class="t">keizerskroning</text>
+<circle cx="190" cy="83" r="7" class="fc"/><text x="185" y="126" class="t" font-weight="700">834</text><text x="185" y="144" class="t">eerste grote</text><text x="185" y="162" class="t">Vikingaanvallen</text>
+<circle cx="290" cy="83" r="7" class="fc"/><text x="305" y="126" class="t" font-weight="700">843</text><text x="305" y="144" class="t">rijk opgesplitst</text>
+<rect x="290" y="74" width="230" height="18" rx="4" fill="#e8a33d"/><text x="430" y="62" class="t" font-weight="700">843–880 burgeroorlogen</text>
+<rect x="680" y="74" width="190" height="18" rx="4" fill="#4f6fd6"/><text x="775" y="62" class="t" font-weight="700">950–1000</text><text x="775" y="126" class="t">ontstaan Frankrijk</text><text x="775" y="144" class="t">en Duitse Rijk</text>
+</g></svg></figure>
+
+<h4>Samenvatting H1 (groene kader)</h4>
+<div class="box on"><p>In de 8ste en 9de eeuw heerste <b>Karel de Grote</b> over het Frankische Rijk. Hij streefde naar <b>centralisatie</b>. Graven en hertogen bestuurden de provincies; ze bleven trouw omdat hij hun gebied kon afnemen, hen beloonde met oorlogsbuit en <b>zendgraven</b> stuurde om te controleren.</p>
+<p>Karel en zijn opvolgers werkten nauw samen met de <b>Kerk</b>. De koning kreeg zijn macht van God, de Kerk bevestigde dat. Geestelijken schreven wetten op en kregen politieke functies. In 800 liet Karel zich door de <b>paus tot keizer kronen</b>: zo was hij een nieuwe Romeinse keizer met meer macht.</p>
+<p>Na Karels dood viel het rijk uit elkaar door het <b>Frankische erfrecht</b> (drie kleinzonen, 843) en de <b>Vikingaanvallen</b>. Graven en hertogen kregen meer macht: <b>decentralisatie</b>.</p></div>
+
+<h4>Begrippen H1</h4>
+<dl class="beg">
+<dt>de abdij</dt><dd>groep gebouwen (waaronder een klooster) waar geestelijken samenleven</dd>
+<dt>de bekering</dt><dd>het (doen) overgaan van iemand naar een bepaalde religie</dd>
+<dt>de bisschop</dt><dd>persoon aan het hoofd van een bisdom (kerkprovincie)</dd>
+<dt>de centralisatie</dt><dd>er wordt bestuurd vanuit één plaats door één persoon of een kleine groep</dd>
+<dt>de decentralisatie</dt><dd>er wordt bestuurd vanuit verschillende plaatsen door verschillende personen</dd>
+<dt>het erfrecht</dt><dd>het recht dat de verdeling van de erfenis en de opvolging regelt</dd>
+<dt>de geestelijke</dt><dd>persoon die godsdienstig gewijd is en voor zijn godsdienst werkt</dd>
+<dt>de graaf</dt><dd>persoon uit de hoge adel die een graafschap bestuurt in naam van de koning</dd>
+<dt>de hertog</dt><dd>persoon uit de hoge adel die een hertogdom bestuurt in naam van de koning</dd>
+<dt>de Kerk</dt><dd>organisatie van het katholieke geloof, met aan het hoofd de paus in Rome</dd>
+<dt>de miniatuur</dt><dd>geschilderde afbeelding in een middeleeuws boek</dd>
+<dt>de monnik</dt><dd>geestelijke die in een klooster woont</dd>
+<dt>de paus</dt><dd>het hoofd van de katholieke Kerk</dd>
+<dt>het wetboek</dt><dd>verzameling van wetten in een boek</dd>
+<dt>de zendgraaf</dt><dd>controleur van de koning die nagaat of graven en hertogen de wetten volgen</dd>
+</dl>
+<hr class="sep">
+</div></section>
+
+<section class="band gs" id="h2" style="padding-top:0"><div class="wrap">
+<div class="kicker">Hoofdstuk 2 · p. 31–41</div>
+<h2>De boer en de viking</h2>
+<p class="hq">Hoofdvraag: wat waren de kenmerken van de Frankische economie?</p>
+<div class="g2">
+<p class="text">De openingsprent (Sint-Pietersabdij, Salzburg, <b>818</b>) is een <b>kalender</b> met twaalf figuren: elke maand een landbouwactiviteit, zoals hout sprokkelen (januari), snoeien (april), ploegen met een <b>handploeg</b> (juni), maaien met een <b>zeis</b> (juli), oogsten met een <b>sikkel</b> (augustus), zaaien (september) en dieren slachten (december).</p>
+<div class="box on"><b class="l">Situering</b>Na de val van het West-Romeinse Rijk werd er een paar eeuwen <b>minder</b> aan landbouw en langeafstandshandel gedaan. Onder Karel de Grote veranderde dat. Voor de handel gebruik je <b>kaart 4</b>.<br><b>Uit vorig jaar:</b> Romeinse grootgrondbezitters zetten <b>slaven</b> in; Germanen en Romeinen hadden een <b>agrarische</b> samenleving; in de Romeinse bloeiperiode was er ook langeafstandshandel (niet enkel regionaal).</div>
+</div>
+
+<h3>Deelvraag 1 · In welke sociale groepen was de samenleving verdeeld?</h3>
+<p class="text">De middeleeuwse maatschappij werd een <b>gelaagde samenleving</b>: opgedeeld in <b>drie standen</b>, met grote verschillen in macht en status. Elke stand had een eigen taak.</p>
+<figure class="fig"><svg viewBox="0 0 900 420" role="img" aria-label="De drie standen als piramide">
+<g font-size="16" text-anchor="middle">
+<path d="M450 20 L600 170 H300Z" fill="#c22d3d"/>
+<line x1="450" y1="20" x2="450" y2="170" stroke="#fff" stroke-width="4"/>
+<path d="M300 170 H600 L820 390 H80Z" fill="#8a6a2f"/>
+<text x="402" y="128" fill="#fff" font-weight="700" font-size="18">adel</text>
+<text x="500" y="128" fill="#fff" font-weight="700" font-size="18">clerus</text>
+<text x="450" y="270" fill="#fff" font-weight="700" font-size="24">derde stand</text>
+<text x="450" y="300" fill="#fff">± 90% van de bevolking</text>
+<text x="450" y="326" fill="#fff">boeren (vooral horigen), handelaars, ambachtslui</text>
+<text x="450" y="360" fill="#fff" font-weight="700" font-size="19">WERKEN</text>
+</g>
+<g font-size="16">
+<text x="20" y="50" class="t" font-weight="700">Adel: besturen en strijden</text>
+<text x="20" y="72" class="t">graaf, hertog, heer</text>
+<path d="M210 80 L380 110" class="sm" stroke-width="2"/>
+<text x="880" y="50" text-anchor="end" class="t" font-weight="700">Clerus: bidden (en besturen)</text>
+<text x="880" y="72" text-anchor="end" class="t">abt, bisschop, priester</text>
+<path d="M690 80 L520 110" class="sm" stroke-width="2"/>
+<text x="880" y="210" text-anchor="end" class="tm">adel + clerus = weinig mensen,</text>
+<text x="880" y="230" text-anchor="end" class="tm">maar alle politieke en</text>
+<text x="880" y="250" text-anchor="end" class="tm">economische macht</text>
+</g></svg></figure>
+
+<div class="g2">
+<div class="box on"><b class="l">Hoe rechtvaardigden adel en clerus de ongelijkheid?</b>Ze zeiden dat de gelaagde samenleving <b>de wil van God</b> was: de "juiste wereldorde". Dat zie je in het <b>Psalter van Utrecht</b> (9de eeuw, gemaakt voor bisschop Ebbo van Reims): bovenaan Christus en engelen, daaronder een heer aan tafel, een geestelijke die God prijst en een ploegende boer.</div>
+<div class="box on"><b class="l">Kon je van stand veranderen?</b><b>Nee</b>, behalve naar de <b>clerus</b>. Een boer kon dus nooit hertog worden, wel geestelijke.<br>De <b>hoge clerus</b> (abten, bisschoppen) kwam uit de <b>adel</b>, de <b>lage clerus</b> (priesters) uit de <b>derde stand</b>.</div>
+</div>
+<div class="box vb"><b class="l">Voorbeeld: de horige Gerbert (inventaris van Saint-Germain, 9de eeuw)</b>
+<p>Gerbert en zijn vrouw Adalgundis zijn <b>horigen</b> van de abdij Saint-Germain. Ze hebben twee kinderen, één boerderij met elf <i>bunuaria</i> (ca. 1,25 ha elk) grond en twee wijngaarden. Hun plichten:</p>
+<ul>
+<li><b>belasting</b> aan het leger: een halve os;</li>
+<li>twee <i>modii</i> wijn (ca. 63 liter elk) om zijn varkens in het bos eikels te laten eten;</li>
+<li>wijn, drie kippen en vijftien eieren;</li>
+<li><b>karweien</b>: zeven percelen van de heer ploegen, hout hakken, karrenvrachten vervoeren, handenarbeid.</li>
+</ul>
+<p>Dit is de bron die je gebruikt voor de vraag "welke plichten hadden horigen tegenover hun heer?" (bron 2).</p></div>
+<div class="box val"><b class="l">Waren alle standen tevreden? Nee!</b>In <b>997</b> kwamen boeren en horigen in <b>Normandië</b> in opstand met de leuze "Onze vijand, dat is onze meester". Ze wilden <b>meer vrijheid</b>. Hertog Radulf sloeg de opstand gruwelijk neer. Let op: het verhaal (Roman de Rou, 12de eeuw) werd geschreven door een <b>geestelijke van adellijke afkomst</b>, dus vanuit het standpunt van de heren.</div>
+
+<h3>Deelvraag 2 · Hoe was de landbouw georganiseerd?</h3>
+<p class="text">In de 9de eeuw gebeurde landbouw op grote <b>landbouwdomeinen</b>. Aan het hoofd stond een <b>heer</b> uit de adel of de hoge clerus. De boeren waren meestal <b>horigen</b>.</p>
+<figure class="fig"><svg viewBox="0 0 900 470" role="img" aria-label="Reconstructie van een Karolingisch landbouwdomein">
+<rect x="0" y="0" width="900" height="470" rx="14" fill="#cfe3b0"/>
+<path d="M0 0 H900 V120 Q700 140 560 110 Q400 80 260 120 Q120 150 0 110Z" fill="#3f6b33"/>
+<g fill="#2c5226"><circle cx="60" cy="50" r="26"/><circle cx="110" cy="70" r="30"/><circle cx="170" cy="40" r="24"/><circle cx="240" cy="66" r="28"/><circle cx="700" cy="40" r="26"/><circle cx="760" cy="72" r="30"/><circle cx="830" cy="44" r="28"/><circle cx="620" cy="70" r="22"/></g>
+<text x="440" y="50" text-anchor="middle" fill="#fff" font-weight="700" font-size="17">F · wilde gronden (bos): varkens eten eikels</text>
+<path d="M0 360 Q200 340 330 380 Q440 410 560 470 H0Z" fill="#7fb3d9"/>
+<text x="120" y="420" fill="#0f3550" font-weight="700" font-size="15">rivier</text>
+<rect x="250" y="350" width="44" height="34" fill="#9a6a3a"/><circle cx="240" cy="380" r="22" fill="none" stroke="#5a3a1a" stroke-width="6"/>
+<text x="300" y="404" fill="#17171c" font-weight="700" font-size="15">G · watermolen</text>
+<g>
+<rect x="420" y="140" width="150" height="70" fill="#e9d9b5" stroke="#8a6a2f" stroke-width="3"/>
+<path d="M410 142 L495 100 L580 142Z" fill="#a0392f"/>
+<text x="495" y="182" text-anchor="middle" fill="#17171c" font-weight="700" font-size="15">A · herenhuis</text>
+<rect x="600" y="160" width="50" height="40" fill="#e9d9b5" stroke="#8a6a2f" stroke-width="3"/><path d="M594 162 L625 136 L656 162Z" fill="#a0392f"/><rect x="619" y="120" width="12" height="22" fill="#e9d9b5" stroke="#8a6a2f" stroke-width="2"/>
+<text x="625" y="222" text-anchor="middle" fill="#17171c" font-weight="700" font-size="15">H · kapel</text>
+</g>
+<g fill="#d8c08a" stroke="#6b5530" stroke-width="2">
+<rect x="350" y="250" width="40" height="30"/><rect x="400" y="262" width="40" height="30"/><rect x="450" y="250" width="40" height="30"/><rect x="500" y="262" width="40" height="30"/></g>
+<g fill="#8a5a2a"><path d="M346 252 L370 234 L394 252Z M396 264 L420 246 L444 264Z M446 252 L470 234 L494 252Z M496 264 L520 246 L544 264Z"/></g>
+<text x="445" y="314" text-anchor="middle" fill="#17171c" font-weight="700" font-size="15">B · hoeves van de horigen</text>
+<g>
+<rect x="600" y="250" width="280" height="200" fill="#efe1a6"/>
+<g stroke="#b59a4a" stroke-width="2"><path d="M600 316 H880 M600 383 H880"/></g>
+<g stroke="#c9b06a" stroke-width="1"><path d="M640 250V450M680 250V450M720 250V450M760 250V450M800 250V450M840 250V450"/></g>
+<rect x="600" y="250" width="120" height="66" fill="#c9a03a" opacity=".55"/>
+<rect x="760" y="316" width="120" height="67" fill="#c9a03a" opacity=".55"/>
+<rect x="640" y="383" width="120" height="67" fill="#c9a03a" opacity=".55"/>
+<text x="740" y="290" text-anchor="middle" fill="#17171c" font-weight="700" font-size="15">C · akkers (drieslagstelsel)</text>
+<text x="740" y="357" text-anchor="middle" fill="#17171c" font-size="14">donker = C1: stroken van de heer</text>
+<text x="740" y="425" text-anchor="middle" fill="#17171c" font-size="14">licht = C2: stroken van de horigen</text>
+</g>
+<g><rect x="40" y="170" width="170" height="110" rx="8" fill="#a9d18a"/>
+<g fill="#fff"><ellipse cx="90" cy="230" rx="14" ry="9"/><ellipse cx="150" cy="210" rx="14" ry="9"/><ellipse cx="130" cy="252" rx="14" ry="9"/></g>
+<text x="125" y="196" text-anchor="middle" fill="#17171c" font-weight="700" font-size="15">D · weiland</text>
+<text x="125" y="300" text-anchor="middle" fill="#17171c" font-size="14">(gemeenschappelijk)</text></g>
+<g><rect x="230" y="160" width="140" height="70" fill="#b7cf8f"/>
+<g stroke="#5a3a6a" stroke-width="3"><path d="M240 170V222M258 170V222M276 170V222M294 170V222M312 170V222M330 170V222M348 170V222M362 170V222"/></g>
+<text x="300" y="250" text-anchor="middle" fill="#17171c" font-weight="700" font-size="15">E · wijngaarden</text></g>
+</svg><figcaption>Vereenvoudigde tekening naar de reconstructie op p. 42 ("Bron onder de loep"). Leer de letters A tot H.</figcaption></figure>
+
+<div class="g2">
+<div class="box on"><b class="l">Wat kreeg de horige?</b>Een eigen <b>woning</b> en <b>landbouwgrond</b> om voor zichzelf te bewerken. Een horige hoort bij het domein, maar heeft wel bepaalde rechten (bezit, huwelijk …). Hij is <b>geen slaaf</b>.</div>
+<div class="box on"><b class="l">Wat moest de horige doen?</b>
+<ul>
+<li>de grond van de <b>heer bewerken</b>;</li>
+<li><b>karweien</b> uitvoeren (onbetaald werk voor de heer);</li>
+<li><b>belastingen</b> betalen met een deel van zijn oogst (wijn, kippen, eieren …).</li>
+</ul></div>
+</div>
+
+<h4>Van tweeslag naar drieslag</h4>
+<div class="g2">
+<div>
+<p><b>Tweeslagstelsel</b> (sinds de oudheid): elk jaar ligt de <b>helft</b> van de grond <b>braak</b> (niets planten) zodat de bodem zich herstelt.</p>
+<div class="scroll"><table><thead><tr><th></th><th>Akker 1</th><th>Akker 2</th></tr></thead><tbody>
+<tr><td>jaar 1</td><td style="background:#e7c45a;color:#17171c">graan</td><td style="background:#a8845a;color:#fff">braak</td></tr>
+<tr><td>jaar 2</td><td style="background:#a8845a;color:#fff">braak</td><td style="background:#e7c45a;color:#17171c">graan</td></tr>
+</tbody></table></div>
+<p class="big"><b>1/2</b> van de grond brengt niets op.</p>
+</div>
+<div>
+<p><b>Drieslagstelsel</b> (vanaf de 8ste eeuw): elk jaar ligt maar <b>een derde</b> braak.</p>
+<div class="scroll"><table><thead><tr><th></th><th>Akker 1</th><th>Akker 2</th><th>Akker 3</th></tr></thead><tbody>
+<tr><td>jaar 1</td><td style="background:#d6a43a;color:#17171c">winter­graan</td><td style="background:#f0d97a;color:#17171c">zomer­graan</td><td style="background:#a8845a;color:#fff">braak</td></tr>
+<tr><td>jaar 2</td><td style="background:#f0d97a;color:#17171c">zomer­graan</td><td style="background:#a8845a;color:#fff">braak</td><td style="background:#d6a43a;color:#17171c">winter­graan</td></tr>
+<tr><td>jaar 3</td><td style="background:#a8845a;color:#fff">braak</td><td style="background:#d6a43a;color:#17171c">winter­graan</td><td style="background:#f0d97a;color:#17171c">zomer­graan</td></tr>
+</tbody></table></div>
+<p class="big"><b>2/3</b> van de grond brengt op: meer voedsel!</p>
+</div>
+</div>
+<p class="text"><b>Wintergraan</b>: zaaien in het najaar, oogsten in de lente/zomer. <b>Zomergraan</b>: zaaien in het voorjaar, oogsten in de zomer.</p>
+
+<div class="box on"><b class="l">Drie redenen waarom de landbouwopbrengst steeg</b>
+<ol><li><b>Ontginningen</b>: bossen kappen en moerassen droogleggen → meer landbouwgrond.</li>
+<li><b>Nieuwe werktuigen</b>, zoals de <b>keerploeg</b> (die de grond omkeert).</li>
+<li>Het <b>drieslagstelsel</b>.</li></ol>
+<p>Plus: de <b>extra arbeid</b> van horigen die heren op hun domeinen inzetten.</p></div>
+
+<h4>Het verband tussen het sociale en het economische domein</h4>
+<div class="chain">
+<div><b>sociaal</b>Tussen 600 en 1100 groeit de bevolking <b>traag</b>: er is <b>meer</b> voedsel nodig.</div><i>→</i>
+<div><b>economisch · bedoeld gevolg</b>Door drieslag, nieuwe werktuigen en ontginningen komen er meer opbrengsten.</div><i>→</i>
+<div><b>sociaal</b>Heren uit adel en clerus zetten <b>horige boeren</b> in voor het landbouwwerk.</div><i>→</i>
+<div><b>economisch</b>Door de stijgende productie kunnen <b>overschotten verhandeld</b> worden.</div><i>→</i>
+<div><b>sociaal · onbedoeld gevolg</b>De bevolking kan <b>traag blijven groeien</b>, hongersnoden worden vermeden.</div>
+</div>
+<figure class="fig"><svg viewBox="0 0 900 260" role="img" aria-label="Schematische bevolkingsgroei 500 tot 1500">
+<g font-size="14">
+<path d="M60 220 H880" class="sm" stroke-width="2"/><path d="M60 220 V20" class="sm" stroke-width="2"/>
+<path d="M60 170 C140 190 200 180 300 160 C420 140 480 120 560 80 C620 52 660 40 700 44 C720 46 730 110 760 120 C800 130 840 100 880 90" fill="none" class="sc" stroke-width="5"/>
+<rect x="140" y="30" width="400" height="190" class="fcs" opacity=".55"/>
+<text x="340" y="56" text-anchor="middle" class="tc" font-weight="700">600–1100: trage groei</text>
+<text x="745" y="160" text-anchor="middle" class="t">daling (pest, 14de eeuw)</text>
+<g class="tm" text-anchor="middle"><text x="60" y="242">500</text><text x="140" y="242">600</text><text x="300" y="242">800</text><text x="540" y="242">1100</text><text x="700" y="242">1300</text><text x="880" y="242">1500</text></g>
+<text x="70" y="16" class="tm">bevolking Europa</text>
+</g></svg><figcaption>Schematisch (vorm van de grafiek op p. 36, geen exacte cijfers).</figcaption></figure>
+<div class="box on"><b class="l">Onthoud</b>De Frankische samenleving was een <b>agrarische</b> samenleving (niet stedelijk). Er was <b>verandering</b> in de landbouwproductie tijdens de eerste eeuwen van de middeleeuwen (meer productie, drieslag).</div>
+
+<h3>Deelvraag 3 · Welke invloed hadden de Vikingen op de handel?</h3>
+<p class="text">De periode <b>750–1100</b> heet soms het <b>Vikingtijdperk</b>. De Vikingen kwamen in contact met het Frankische Rijk door te <b>koloniseren</b>, te <b>plunderen</b> en <b>handel te drijven</b>.</p>
+<figure class="fig"><svg viewBox="0 0 900 300" role="img" aria-label="Vikingschip met kenmerken">
+<rect width="900" height="300" rx="14" fill="#1d2b55"/>
+<rect y="200" width="900" height="100" fill="#14214a"/>
+<path d="M0 214 q30 -10 60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0" stroke="#ffffff30" stroke-width="3" fill="none"/>
+<line x1="450" y1="30" x2="450" y2="196" stroke="#5a3a1a" stroke-width="7"/>
+<path d="M370 46 H530 Q536 110 530 170 H370 Q364 110 370 46Z" fill="#f3ead8"/>
+<path d="M394 46 H418 V170 H394Z M442 46 H466 V170 H442Z M490 46 H514 V170 H490Z" fill="#c22d3d"/>
+<path d="M230 200 Q450 250 670 200 L690 180 Q450 230 210 180Z" fill="#8a5a2a"/>
+<path d="M670 200 Q706 170 698 130 Q694 110 712 104 Q726 110 718 124 Q708 132 714 148 Q720 180 690 206Z" fill="#8a5a2a"/>
+<path d="M230 200 Q200 170 210 140" stroke="#8a5a2a" stroke-width="10" fill="none" stroke-linecap="round"/>
+<g fill="#f6c453" stroke="#5a3a1a" stroke-width="2"><circle cx="290" cy="206" r="9"/><circle cx="340" cy="214" r="9"/><circle cx="390" cy="218" r="9"/><circle cx="440" cy="219" r="9"/><circle cx="490" cy="218" r="9"/><circle cx="540" cy="214" r="9"/><circle cx="590" cy="208" r="9"/></g>
+<g font-size="15" fill="#fff">
+<text x="740" y="70" font-weight="700">C · drakenkop</text><text x="740" y="90">om vijanden af te</text><text x="740" y="110">schrikken</text>
+<path d="M736 96 L716 108" stroke="#fff" stroke-width="2"/>
+<text x="30" y="60" font-weight="700">B · 30 roeiers</text><text x="30" y="80">snel en sterk</text>
+<path d="M150 70 L290 196" stroke="#fff" stroke-width="2"/>
+<text x="560" y="270" font-weight="700">A · ondiep schip</text><text x="560" y="290">vaart op rivieren én op volle zee</text>
+<path d="M556 262 L500 236" stroke="#fff" stroke-width="2"/>
+</g></svg><figcaption>Vikingschip, 9de eeuw (Noorwegen), opgegraven uit een grafheuvel. Gebruikt voor transport, handel, oorlog, plundering en ontdekkingsreizen.</figcaption></figure>
+
+<div class="g2">
+<div class="box on"><b class="l">Waarom waren de handelsroutes vooral maritiem?</b>Dankzij hun <b>snelle, sterke en wendbare schepen</b> konden de Vikingen over zee en over rivieren varen, tot in Rusland, Oekraïne en de <b>Arabische wereld</b>. Hun belangrijkste handelsroutes waren dus <b>maritiem</b> (niet continentaal).</div>
+<div class="box on"><b class="l">Wat verhandelden ze?</b>
+<ul><li><b>slaven</b>: gevangenen van hun plundertochten (volgens historicus Neil Price de belangrijkste handel langs de oostelijke rivieren);</li>
+<li>hun eigen <b>verfijnde ambachtelijke producten</b>, zoals gouden juwelen (10de eeuw).</li></ul></div>
+</div>
+
+<h4>Twee getuigen, twee beelden</h4>
+<div class="scroll"><table class="stack">
+<thead><tr><th></th><th>Bron 3: monniken van Fulda</th><th>Bron 4: Ibn Fadlan (922)</th></tr></thead>
+<tbody>
+<tr><td>Wie?</td><td>monniken, <b>slachtoffer</b> van de plundertochten</td><td>Arabische reiziger, <b>handelspartner</b></td></tr>
+<tr><td>Beeld van de Vikingen</td><td>plunderaars, barbaars, "ergste heidenen", onbeschaafd</td><td>indrukwekkend, "perfecte fysieke wezens", groot als palmbomen</td></tr>
+<tr><td>Emotie</td><td><b>afschuw</b></td><td><b>bewondering</b></td></tr>
+</tbody></table></div>
+<div class="box val"><b class="l">Welke bron is betrouwbaar?</b><b>Geen van beide</b> geeft een zeer betrouwbaar beeld. Beide getuigen zijn <b>beïnvloed door hun eigen contact</b> met de Vikingen. Daarom zijn bronnen over de Vikingen niet altijd betrouwbaar. De Vikingen waren niet alleen plunderaars en barbaren: ze waren ook <b>verfijnde ambachtslui, slimme handelaars</b> en hadden <b>uitstekende schepen</b>.</div>
+
+<h4>Plundertochten en slavenhandel: een vicieuze cirkel</h4>
+<figure class="fig"><svg viewBox="0 0 900 300" role="img" aria-label="Cirkel van plundering en slavenhandel">
+<g font-size="16" text-anchor="middle">
+<rect x="20" y="110" width="250" height="90" rx="16" class="fcs"/>
+<text x="145" y="146" class="tc" font-weight="700">Plundertochten</text><text x="145" y="170" class="t">in West-Europa:</text><text x="145" y="190" class="t">slaven als buit</text>
+<rect x="325" y="20" width="250" height="90" rx="16" class="fcs"/>
+<text x="450" y="56" class="tc" font-weight="700">Slavenhandel</text><text x="450" y="80" class="t">slaven verkocht in de</text><text x="450" y="100" class="t">Arabische wereld</text>
+<rect x="630" y="110" width="250" height="90" rx="16" class="fcs"/>
+<text x="755" y="146" class="tc" font-weight="700">Grote vraag</text><text x="755" y="170" class="t">naar slaven in de</text><text x="755" y="190" class="t">Arabische wereld</text>
+<rect x="325" y="200" width="250" height="90" rx="16" class="fcs"/>
+<text x="450" y="236" class="tc" font-weight="700">Meer plunderen</text><text x="450" y="260" class="t">om genoeg aanbod</text><text x="450" y="280" class="t">te hebben</text>
+<g class="sc" stroke-width="3" fill="none"><path d="M200 108 Q230 60 318 62"/><path d="M582 62 Q680 60 720 104"/><path d="M720 204 Q680 246 582 246"/><path d="M318 246 Q220 246 200 204"/></g>
+<g class="fc"><path d="M322 62 l-12 -7 v14z"/><path d="M722 108 l-2 -13 -11 7z"/><path d="M578 246 l12 -7 v14z"/><path d="M198 200 l12 6 -1 -13z"/></g>
+</g></svg></figure>
+<div class="box on"><b class="l">Besluit</b>De plundertochten van de Vikingen waren zowel een <b>oorzaak</b> als een <b>gevolg</b> van de slavenhandel. Maar: de Vikingen begonnen <b>niet</b> te plunderen omdat hun Arabische handelspartners daarom vroegen (stelling uit de zelftoets = fout).</div>
+
+<h4>Samenvatting H2 (groene kader)</h4>
+<div class="box on"><p>De gelaagde samenleving was opgedeeld in drie standen: <b>adel, clerus en derde stand</b>. De meeste macht lag bij grootgrondbezitters uit adel en clerus. Het overgrote deel van de bevolking hoorde bij de derde stand maar had amper macht. <b>Horige boeren</b> werkten op grote <b>landbouwdomeinen</b>: ze kregen een huis en grond, maar moesten ook de grond van de heer bewerken, belastingen betalen en karweien uitvoeren.</p>
+<p>Door de arbeid van horigen werden woeste gronden landbouwgrond. Met het <b>drieslagstelsel</b> bewerkten ze meer oppervlakte. De opbrengsten namen toe, de bevolking groeide traag, hongersnoden werden vermeden en de <b>overschotten stimuleerden de handel</b>.</p>
+<p>De <b>Vikingen</b> reisden met uitstekende schepen tot in de Arabische wereld. Ze plunderden de kusten van West-Europa en verkochten hun buit (waaronder <b>slaven</b>), maar ook eigen verfijnde ambachtelijke producten.</p></div>
+
+<h4>Begrippen H2</h4>
+<dl class="beg">
+<dt>de abt</dt><dd>het hoofd van een klooster, vaak van adellijke afkomst</dd>
+<dt>de clerus</dt><dd>de stand in dienst van de Kerk; synoniem voor geestelijken</dd>
+<dt>de derde stand</dt><dd>de laagste stand: boeren, ambachtslui en handelaars</dd>
+<dt>het drieslagstelsel</dt><dd>systeem waarbij elk jaar afwisselend op een derde van de grond niets wordt geplant</dd>
+<dt>de gelaagde samenleving</dt><dd>samenleving opgedeeld in lagen met grote verschillen in macht en status</dd>
+<dt>de heiden</dt><dd>iemand die geen of een andere godsdienst heeft</dd>
+<dt>de horige</dt><dd>boer die bij het landbouwdomein van een heer hoort, maar toch bepaalde rechten heeft (bezit, huwelijk …)</dd>
+<dt>de karwei</dt><dd>dienst die ondergeschikten voor hun heer moeten doen, meestal zonder betaling</dd>
+<dt>het tweeslagstelsel</dt><dd>systeem waarbij elk jaar afwisselend op de helft van de grond niets wordt geplant</dd>
+<dt>maritiem / continentaal</dt><dd>over zee / over land</dd>
+<dt>agrarische samenleving</dt><dd>samenleving waarin de meeste mensen van landbouw leven</dd>
+</dl>
+</div></section>
+
+<!-- ================= WETENSCHAPPEN ================= -->
+<div class="band sub n" id="wet"><div class="wrap">
+<h2>Natuurwetenschappen</h2>
+<p>Thema 1 gaat over <b>stoffen</b>: wat is zuiver, wat is een mengsel en hoe haal je een mengsel uit elkaar? Thema 2 gaat over <b>krachten</b>: hoe teken je ze, hoe tel je ze op, en hoe veranderen ze de beweging van een voorwerp?</p>
+<div class="chap">
+<a href="#t1"><b>1.1 Materie en stoffen</b><span>p. 9–23 · stofeigenschappen, veiligheid</span></a>
+<a href="#t1-2"><b>1.2 Mengsels</b><span>p. 24–30 · homogeen en heterogeen</span></a>
+<a href="#t1-3"><b>1.3 Scheidingstechnieken</b><span>p. 31–44 · zeven tot destilleren</span></a>
+<a href="#t2"><b>2.1 Krachten</b><span>p. 51–71 · effect, vector, resultante</span></a>
+<a href="#t2-2"><b>2.2 Kracht en beweging</b><span>p. 72–96 · snelheid, traagheid, Newton</span></a>
+</div>
+</div></div>
+
+<section class="band ws" id="t1"><div class="wrap">
+<div class="kicker">Thema 1 · Hoofdstuk 1 · p. 9–23</div>
+<h2>Materie en stoffen</h2>
+
+<h3>Stof of voorwerp?</h3>
+<div class="g2">
+<div class="box on"><b class="l">Stof</b>het materiaal waaruit iets bestaat: water, plastic, suiker, lucht, kalk, zilver, olie.</div>
+<div class="box on"><b class="l">Voorwerp</b>een ding met een vorm, gemaakt uit stof(fen): spiegel, fiets, suikerklontje, gouden ring.</div>
+</div>
+
+<h3>Zuivere stof, mengsel en bestanddeel</h3>
+<figure class="fig"><svg id="pm" viewBox="0 0 900 260" role="img" aria-label="Deeltjesmodel van een zuivere stof en een mengsel"></svg>
+<figcaption>Deeltjesmodel: elke soort deeltje heeft een eigen kleur.</figcaption></figure>
+<div class="g3">
+<div class="box on"><b class="l">Zuivere stof</b>bestaat uit <b>één soort stof</b>, dus enkel deeltjes van dezelfde soort.<br><span style="color:var(--mute)">vb. koper, zuurstofgas, ethanol, gedestilleerd water, suiker, 24-karaats goud</span></div>
+<div class="box on"><b class="l">Mengsel</b>bestaat uit <b>meerdere zuivere stoffen</b> samen, dus meerdere soorten deeltjes.<br><span style="color:var(--mute)">vb. lucht, cola, staal, limonade, pannenkoekenbeslag, leidingwater</span></div>
+<div class="box on"><b class="l">Bestanddeel</b>een stof die in een mengsel zit.<br><span style="color:var(--mute)">vb. de bestanddelen van leidingwater zijn water, kalk en mineralen</span></div>
+</div>
+<div class="box vb"><b class="l">Proef: gedestilleerd water tegenover leidingwater</b>Je verwarmt beide tot al het water verdampt is. Bij <b>gedestilleerd water</b> blijft <b>niets</b> over → zuivere stof. Bij <b>leidingwater</b> blijft een <b>witte stof</b> (kalk) over → mengsel. De witte stof verdampt niet mee omdat ze pas bij een veel hogere temperatuur van aggregatietoestand verandert.</div>
+<div class="box val"><b class="l">Valkuil: "zuiver" in het dagelijks leven</b>In het dagelijks leven betekent zuiver: proper, hygiënisch, helder. In de wetenschappen betekent het: <b>één soort stof / deeltjes</b>. Helder kraantjeswater is dus <b>geen</b> zuivere stof!</div>
+
+<h3>Stofeigenschappen</h3>
+<p class="text">Een <b>stofeigenschap</b> is een eigenschap die <b>specifiek</b> (uniek) is voor een zuivere stof. Daaraan kun je een stof herkennen.</p>
+<div class="g2">
+<div class="box on"><b class="l">Wél stofeigenschappen</b>kookpunt · smeltpunt · stolpunt · massadichtheid · kleur · geur · smaak · glans · oplosbaarheid · elektrische geleidbaarheid · warmtegeleidbaarheid · brandbaarheid · aggregatietoestand bij kamertemperatuur</div>
+<div class="box val"><b class="l">Géén stofeigenschappen</b>massa · volume · vorm · temperatuur<br>Die horen bij een <b>voorwerp</b>, niet bij de stof. Een suikerklontje is kubusvormig (vorm: geen stofeigenschap), wit en oplosbaar in water (wel stofeigenschappen).</div>
+</div>
+
+<h4>Aggregatietoestanden en faseovergangen</h4>
+<figure class="fig"><svg viewBox="0 0 900 400" role="img" aria-label="Driehoek met vast, vloeibaar en gas en alle faseovergangen">
+<g font-size="17" text-anchor="middle">
+<circle cx="450" cy="80" r="56" class="fc"/><text x="450" y="86" class="tw" font-weight="700" font-size="20">vast</text>
+<circle cx="170" cy="320" r="56" class="fc"/><text x="170" y="326" class="tw" font-weight="700" font-size="20">vloeibaar</text>
+<circle cx="730" cy="320" r="56" class="fc"/><text x="730" y="326" class="tw" font-weight="700" font-size="20">gas</text>
+<g class="sc" stroke-width="3" fill="none">
+<path d="M400 110 L222 290"/><path d="M200 270 L378 92"/>
+<path d="M500 110 L678 290"/><path d="M700 270 L522 92"/>
+<path d="M230 308 H670"/><path d="M670 340 H230"/></g>
+<g class="fc"><path d="M222 290 l3 -14 10 10z"/><path d="M378 92 l-3 14 -10 -10z"/><path d="M678 290 l-14 -3 10 -10z"/><path d="M522 92 l14 3 -10 10z"/><path d="M672 308 l-12 -7 v14z"/><path d="M228 340 l12 -7 v14z"/></g>
+<text x="248" y="186" class="t" font-weight="700" transform="rotate(-45 248 186)">stollen</text>
+<text x="334" y="214" class="t" font-weight="700" transform="rotate(-45 334 214)">smelten</text>
+<text x="648" y="186" class="t" font-weight="700" transform="rotate(45 648 186)">desublimeren</text>
+<text x="566" y="214" class="t" font-weight="700" transform="rotate(45 566 214)">sublimeren</text>
+<text x="450" y="298" class="t" font-weight="700">verdampen / koken →</text>
+<text x="450" y="366" class="t" font-weight="700">← condenseren</text>
+</g></svg><figcaption>Pijlen naar rechts en naar beneden (smelten, verdampen, sublimeren) vragen warmte; de andere geven warmte af.</figcaption></figure>
+<div class="g3">
+<div class="box on"><b class="l">Kookpunt</b>temperatuur waarbij de stof <b>kookt</b> (vloeibaar → gas). Water: 100 °C, ethanol: 78 °C, ether: 35 °C.</div>
+<div class="box on"><b class="l">Smeltpunt</b>temperatuur waarbij de stof <b>smelt</b> (vast → vloeibaar). IJs: 0 °C, ijzer: 1538 °C, paraffine: 37 °C.</div>
+<div class="box on"><b class="l">Stolpunt</b>temperatuur waarbij de stof <b>stolt</b> (vloeibaar → vast). Bij een zuivere stof = smeltpunt. Ethanol: −114,4 °C.</div>
+</div>
+<div class="box tip"><b class="l">Zo lees je de aggregatietoestand af</b>
+<ul><li>temperatuur <b>lager</b> dan het smeltpunt → <b>vast</b></li>
+<li>temperatuur <b>tussen</b> smelt- en kookpunt → <b>vloeibaar</b></li>
+<li>temperatuur <b>hoger</b> dan het kookpunt → <b>gasvormig</b></li></ul>
+<b>Voorbeeld paraffine</b> (smeltpunt 37 °C, kookpunt 370 °C): bij 0 °C en 20 °C vast, bij 120 °C vloeibaar, boven 370 °C gas.</div>
+
+<h4>De afkoelcurve (zoals op je toets: aceton)</h4>
+<p class="text">Aceton wordt afgekoeld van 150 °C tot −100 °C. Kookpunt = 56 °C, smeltpunt = −94,8 °C. Tijdens een faseovergang blijft de temperatuur <b>constant</b>: dat zie je als een <b>horizontaal stuk</b> (plateau).</p>
+<figure class="fig"><svg viewBox="0 0 900 420" role="img" aria-label="Afkoelcurve van aceton">
+<g font-size="15">
+<path d="M90 20 V400" class="sk" stroke-width="2"/><path d="M90 236 H880" class="sk" stroke-width="2"/>
+<path d="M880 236 l-12 -6 v12z M90 20 l-6 12 h12z" class="t"/>
+<text x="76" y="30" text-anchor="end" class="t" font-weight="700">θ (°C)</text>
+<text x="872" y="260" text-anchor="end" class="t" font-weight="700">t (min)</text>
+<g class="tm" text-anchor="end"><text x="80" y="54">150</text><text x="80" y="149">56</text><text x="80" y="240">0</text><text x="80" y="388">−100</text><text x="80" y="370">−94,8</text></g>
+<path d="M90 145 H880 M90 365 H880" class="sm" stroke-width="1" stroke-dasharray="6 6"/>
+<polyline points="90,50 260,145 470,145 640,365 800,365 860,380" fill="none" class="sc" stroke-width="6" stroke-linejoin="round"/>
+<text x="150" y="80" class="t" font-weight="700">gasvormig</text>
+<text x="365" y="132" text-anchor="middle" class="tc" font-weight="700" font-size="17">condenseren (gas + vloeibaar)</text>
+<text x="545" y="205" class="t" font-weight="700">vloeibaar</text>
+<text x="720" y="352" text-anchor="middle" class="tc" font-weight="700" font-size="17">stollen</text>
+<text x="830" y="406" class="t" font-weight="700">vast</text>
+<text x="100" y="140" class="tm">kookpunt</text>
+<text x="100" y="360" class="tm">smeltpunt</text>
+</g></svg></figure>
+<div class="box on"><b class="l">Zo bespreek je elke fase van de curve</b>
+<ol><li><b>150 → 56 °C</b>: aceton is <b>gasvormig</b>, de temperatuur daalt.</li>
+<li><b>Plateau bij 56 °C</b>: aceton <b>condenseert</b> (gas → vloeibaar). Temperatuur blijft gelijk.</li>
+<li><b>56 → −94,8 °C</b>: aceton is <b>vloeibaar</b>, de temperatuur daalt.</li>
+<li><b>Plateau bij −94,8 °C</b>: aceton <b>stolt</b> (vloeibaar → vast).</li>
+<li><b>Onder −94,8 °C</b>: aceton is <b>vast</b>, de temperatuur daalt verder.</li></ol>
+Bij <b>opwarmen</b> krijg je dezelfde curve maar stijgend: plateaus heten dan <b>smelten</b> en <b>koken/verdampen</b>.</div>
+<div class="box val"><b class="l">Valkuil: een mengsel heeft geen vast kookpunt</b>Gedestilleerd water kookt bij 100 °C, zoutwater met één lepel zout bij 103 °C, met vijf lepels bij 105 °C: <b>hoe meer zout, hoe hoger</b>. Een mengsel kookt en stolt niet bij één specifieke temperatuur, daarom staat <b>zoutwater niet in de tabel</b> met stofeigenschappen. Zoutwater bevriest in de diepvries ook niet waar gedestilleerd water wel ijs wordt.</div>
+
+<h4>Massadichtheid ρ</h4>
+<div class="g2">
+<div>
+<p>De <b>massadichtheid</b> (symbool <b>ρ</b>, "rho") is de <b>constante verhouding</b> van de massa en het volume van een stof.</p>
+<p class="big" style="font-size:28px;font-family:Archivo,sans-serif"><b style="color:var(--c)">ρ = m / V</b></p>
+<p>eenheid: <b>g/cm³</b> (of kg/m³)</p>
+<div class="scroll"><table><thead><tr><th>Stof</th><th>ρ (g/cm³)</th></tr></thead><tbody>
+<tr><td>ethanol</td><td>0,791</td></tr><tr><td>hout</td><td>± 0,72</td></tr><tr><td>ijs</td><td>0,917</td></tr><tr><td>water</td><td>0,998 (≈ 1)</td></tr><tr><td>ijzer</td><td>7,86 (≈ 7,9)</td></tr><tr><td>koper</td><td>8,92</td></tr><tr><td>lood</td><td>11,34</td></tr>
+</tbody></table></div>
+</div>
+<figure class="fig" style="margin:0"><svg viewBox="0 0 420 340" role="img" aria-label="Drijven, zweven en zinken in een beker water">
+<rect x="60" y="40" width="300" height="270" rx="10" fill="none" class="sk" stroke-width="4"/>
+<rect x="64" y="90" width="292" height="216" fill="#5aa9e6" opacity=".45"/>
+<rect x="100" y="72" width="70" height="34" rx="4" fill="#c89a5a"/>
+<text x="135" y="64" text-anchor="middle" class="t" font-size="15" font-weight="700">hout drijft</text>
+<circle cx="225" cy="190" r="22" fill="#e8f2fb" stroke="#5aa9e6" stroke-width="3"/>
+<text x="225" y="236" text-anchor="middle" class="t" font-size="15" font-weight="700">zweeft</text>
+<rect x="270" y="270" width="60" height="34" rx="4" fill="#6d6f78"/>
+<text x="300" y="262" text-anchor="middle" class="t" font-size="15" font-weight="700">ijzer zinkt</text>
+<text x="210" y="334" text-anchor="middle" class="tm" font-size="14">water: ρ ≈ 1 g/cm³</text>
+</svg></figure>
+</div>
+<div class="box on"><b class="l">Onthoud: drijven, zweven, zinken</b>
+<ul><li>ρ stof <b>kleiner</b> dan ρ vloeistof → <b>drijft</b> (hout, ijs op water)</li>
+<li>ρ stof <b>gelijk</b> aan ρ vloeistof → <b>zweeft</b></li>
+<li>ρ stof <b>groter</b> dan ρ vloeistof → <b>zinkt</b> (ijzer in water, ijs in ethanol)</li></ul>
+Een kleine spijker zinkt en een groot stuk hout drijft: het gaat dus niet om de massa of het volume apart, maar om de <b>verhouding</b> massa/volume.</div>
+<div class="g2">
+<div class="box vb"><b class="l">Rekenvoorbeeld</b>50 cm³ water heeft een massa van 50 g.<br>ρ = m / V = 50 g / 50 cm³ = <b>1 g/cm³</b><br><br>1 cm³ ijzer weegt 7,9 g → ρ = 7,9 g / 1 cm³ = <b>7,9 g/cm³</b></div>
+<div class="box vb"><b class="l">Redeneervoorbeelden</b><b>Lood en ijzer met hetzelfde volume</b> op een balans: de balans helt naar het <b>lood</b>, want bij hetzelfde volume heeft de stof met de grootste ρ de grootste massa.<br><br><b>Juwelen uit hetzelfde goudmengsel</b>: armband, ring en ketting hebben <b>dezelfde</b> massadichtheid (zelfde stof, andere vorm).</div>
+</div>
+
+<h3 id="t1-veilig">1.2 Veilig omgaan met stoffen</h3>
+<p class="text">Een <b>gevaarlijke stof</b> is schadelijk voor de gezondheid bij opname via de <b>mond</b>, via <b>inademing</b> of via de <b>huid</b>. Op het etiket vind je:</p>
+<div class="g3">
+<div class="box on"><b class="l">H-zinnen = Hazard = gevaar</b>verwijzen naar de <b>gevaren</b> en in welke situatie er gevaar is.<br>vb. H222 zeer licht ontvlambare aerosol · H319 veroorzaakt ernstige oogirritatie · "Dodelijk bij inslikken"</div>
+<div class="box on"><b class="l">P-zinnen = Precaution = voorzorg</b>verwijzen naar <b>veiligheidsaanbevelingen</b>: hoe beperk je het risico?<br>vb. P261 inademing van damp vermijden · P251 houder onder druk niet doorboren · "Buiten bereik van kinderen houden"</div>
+<div class="box on"><b class="l">Gevarensymbolen</b>een <b>afbeelding</b> die de gevaren van een stof weergeeft: rode ruit met een zwart symbool op een witte achtergrond.</div>
+</div>
+<div class="hz" id="hz"></div>
+<div class="box vb"><b class="l">Voorbeeld: etiket aceton</b>Symbolen: <b>ontvlambaar</b> en <b>irriterend</b>.<br><b>H-zinnen (gevaar)</b>: H225 licht ontvlambare vloeistof en damp · H319 veroorzaakt ernstige oogirritatie · H336 kan slaperigheid of duizeligheid veroorzaken.<br><b>P-zinnen (voorzorg)</b>: P210 verwijderd houden van warmte, vonken, open vuur · P233 in goed gesloten verpakking bewaren · P305+351+338 bij contact met de ogen: voorzichtig afspoelen met water.</div>
+<div class="box tip"><b class="l">Ezelsbrug</b><b>H</b> = <b>H</b>elp, gevaar! · <b>P</b> = <b>P</b>as op, zo doe je het veilig.</div>
+<hr class="sep">
+</div></section>
+
+<section class="band ws" id="t1-2" style="padding-top:0"><div class="wrap">
+<div class="kicker">Thema 1 · Hoofdstuk 2 · p. 24–30</div>
+<h2>Mengsels</h2>
+<div class="g2">
+<div class="box on"><b class="l">Heterogeen mengsel</b>je kunt de bestanddelen <b>wél onderscheiden</b> (met het blote oog of een vergrootglas).<br><span style="color:var(--mute)">vb. zadenmix, olie in water, groentesoep, inhoud van je pennenzak, modder</span></div>
+<div class="box on"><b class="l">Homogeen mengsel</b>je kunt de bestanddelen <b>niet meer onderscheiden</b>.<br><span style="color:var(--mute)">vb. thee, het metaalmengsel van een euromunt, leidingwater, wijn, suikerwater</span></div>
+</div>
+<p class="text">Mengsels deel je in volgens de <b>deeltjesgrootte / zichtbaarheid</b> van de bestanddelen. Daarna geef je ze een specifieke naam volgens de <b>aggregatietoestanden</b> van de bestanddelen.</p>
+
+<h3>Specifieke namen</h3>
+<div class="scroll"><table class="stack">
+<thead><tr><th>Naam</th><th>Soort</th><th>Samenstelling</th><th>Voorbeelden</th></tr></thead>
+<tbody>
+<tr><td><b>grof mengsel</b></td><td>heterogeen</td><td>vast + vast</td><td>inhoud pennenzak, zadenmix, zand en steentjes</td></tr>
+<tr><td><b>suspensie</b></td><td>heterogeen</td><td>vast in vloeistof (vaste deeltjes zweven tijdelijk na schudden)</td><td>vers fruitsap, maïzena in water, modder, vanillepoeder in melk</td></tr>
+<tr><td><b>emulsie</b></td><td>heterogeen</td><td>vloeistof in vloeistof (druppels zweven tijdelijk na schudden)</td><td>olie in water, verse melk, mayonaise, vinaigrette</td></tr>
+<tr><td><b>rook</b> (aerosol)</td><td>heterogeen</td><td>fijne vaste deeltjes in een gas</td><td>schoorsteenrook, sigarettenrook, walm van een gedoofde kaars</td></tr>
+<tr><td><b>nevel</b> (aerosol)</td><td>heterogeen</td><td>fijne vloeistofdruppels in een gas</td><td>mist, luchtverfrisser, deospray, druppels bij niezen</td></tr>
+<tr><td><b>schuim</b></td><td>heterogeen</td><td>gas in een vloeistof</td><td>badschuim, scheerschuim, opgeklopt eiwit, slagroom</td></tr>
+<tr><td><b>oplossing</b></td><td>homogeen</td><td>vast, vloeistof of gas opgelost in een vloeistof</td><td>suikerwater, pekel, azijn, jenever, spuitwater en frisdrank (in gesloten fles), leidingwater</td></tr>
+<tr><td><b>legering</b></td><td>homogeen</td><td>vast + vast (metalen)</td><td>brons (koper + tin), inox (roestvrij staal), wit goud, 18-karaats goud</td></tr>
+<tr><td><b>gasmengsel</b></td><td>homogeen</td><td>gas + gas</td><td>lucht (stikstof + zuurstof), lpg, aardgas</td></tr>
+</tbody></table></div>
+<figure class="fig"><svg viewBox="0 0 900 300" role="img" aria-label="Boomschema van mengsels">
+<g font-size="16" text-anchor="middle">
+<rect x="350" y="10" width="200" height="48" rx="12" class="fc"/><text x="450" y="40" class="tw" font-weight="700" font-size="18">mengsel</text>
+<rect x="120" y="96" width="240" height="48" rx="12" class="fcs"/><text x="240" y="126" class="tc" font-weight="700" font-size="17">heterogeen (zichtbaar)</text>
+<rect x="560" y="96" width="240" height="48" rx="12" class="fcs"/><text x="680" y="126" class="tc" font-weight="700" font-size="17">homogeen (onzichtbaar)</text>
+<path d="M450 58 V78 H240 V96 M450 78 H680 V96 M240 144 V170 M680 144 V170" class="sc" stroke-width="3" fill="none"/>
+<g class="t">
+<text x="240" y="196">grof mengsel · V + V</text>
+<text x="240" y="220">suspensie · V in VL</text>
+<text x="240" y="244">emulsie · VL in VL</text>
+<text x="240" y="268">rook · V in G | nevel · VL in G</text>
+<text x="240" y="292">schuim · G in VL</text>
+<text x="680" y="196">oplossing · … in VL</text>
+<text x="680" y="220">legering · V + V</text>
+<text x="680" y="244">gasmengsel · G + G</text>
+</g></g></svg><figcaption>V = vast, VL = vloeibaar, G = gas.</figcaption></figure>
+<div class="box val"><b class="l">Valkuilen</b>
+<ul><li><b>Grof mengsel</b> en <b>legering</b> zijn allebei vast + vast. Zie je de stukjes? → grof mengsel. Zie je ze niet (metaal) → legering.</li>
+<li><b>Suspensie</b> en <b>oplossing</b> zijn allebei vast + vloeistof. Troebel, zakt het naar de bodem? → suspensie. Helder (ook als het gekleurd is!) → oplossing.</li>
+<li><b>Melk</b> is een <b>emulsie</b> (vetdruppels in water), <b>niet</b> een oplossing.</li>
+<li><b>Rook</b> = vast in gas, <b>nevel</b> = vloeistof in gas. Samen heten ze <b>aerosol</b>.</li></ul></div>
+<div class="box vb"><b class="l">Voorbeeld volledig uitgewerkt: suikerwater</b>Bestanddelen: suiker en water · aggregatietoestanden: vast en vloeibaar · bestanddelen niet zichtbaar → <b>homogeen</b> · specifieke naam: <b>oplossing</b>.</div>
+<hr class="sep">
+</div></section>
+
+<section class="band ws" id="t1-3" style="padding-top:0"><div class="wrap">
+<div class="kicker">Thema 1 · Hoofdstuk 3 · p. 31–44</div>
+<h2>Scheidingstechnieken</h2>
+<p class="text">Bij het <b>scheiden</b> van een mengsel zonder je één of meer bestanddelen af. Elke scheidingstechniek steunt op een <b>verschil in een stofeigenschap</b> tussen de bestanddelen. Dat is de kern: leer voor elke techniek <b>de stofeigenschap</b>, <b>het soort mengsel</b> en <b>twee voorbeelden</b>.</p>
+
+<h3>Heterogene mengsels scheiden</h3>
+<div class="g2">
+<figure class="fig" style="margin:0"><svg viewBox="0 0 420 330" role="img" aria-label="Filtreeropstelling">
+<path d="M130 40 H290 L222 140 V190 H198 V140Z" fill="none" class="sk" stroke-width="4" stroke-linejoin="round"/>
+<path d="M146 48 H274 L214 132 H206Z" fill="#f3ead8" stroke="#c7b48a" stroke-width="2"/>
+<path d="M160 60 H260 L232 98 H188Z" fill="#a37a45"/>
+<path d="M160 290 L180 230 V196 H240 V230 L260 290Z" fill="none" class="sk" stroke-width="4" stroke-linejoin="round"/>
+<path d="M168 290 L178 262 H242 L252 290Z" fill="#5aa9e6" opacity=".6"/>
+<path d="M210 196 V250" stroke="#5aa9e6" stroke-width="3" stroke-dasharray="4 6"/>
+<g font-size="15" class="t"><text x="300" y="52">trechter</text><text x="300" y="98">filtreerpapier</text><text x="300" y="118">+ residu (zand)</text><text x="280" y="276">erlenmeyer</text><text x="280" y="296">+ filtraat (water)</text></g>
+<g class="sm" stroke-width="1.5"><path d="M296 48 H284M296 94 L262 84M276 272 H252"/></g>
+<text x="210" y="322" text-anchor="middle" class="tc" font-weight="700" font-size="16">filtreren: op basis van deeltjesgrootte</text>
+</svg></figure>
+<figure class="fig" style="margin:0"><svg viewBox="0 0 420 330" role="img" aria-label="Decanteren">
+<g transform="rotate(-35 150 160)"><rect x="90" y="90" width="120" height="150" rx="8" fill="none" class="sk" stroke-width="4"/>
+<rect x="94" y="200" width="112" height="36" fill="#a37a45"/><rect x="94" y="140" width="112" height="60" fill="#5aa9e6" opacity=".55"/></g>
+<path d="M250 150 Q268 180 270 230" stroke="#5aa9e6" stroke-width="6" fill="none" opacity=".7"/>
+<rect x="230" y="220" width="110" height="80" rx="6" fill="none" class="sk" stroke-width="4"/>
+<rect x="234" y="256" width="102" height="40" fill="#5aa9e6" opacity=".55"/>
+<g font-size="15" class="t"><text x="30" y="290">bezinksel blijft</text><text x="30" y="308">achter (grootste ρ)</text><text x="300" y="200">vloeistof</text><text x="300" y="218">overgieten</text></g>
+<text x="210" y="30" text-anchor="middle" class="tc" font-weight="700" font-size="16">decanteren: op basis van massadichtheid</text>
+</svg></figure>
+</div>
+<div class="scroll"><table class="stack">
+<thead><tr><th>Techniek</th><th>Steunt op verschil in</th><th>Soort mengsel</th><th>Voorbeelden</th></tr></thead>
+<tbody>
+<tr><td><b>zeven</b></td><td>deeltjesgrootte</td><td>grof mengsel; grote vaste deeltjes in een vloeistof</td><td>pasta afgieten in een vergiet, schelpen uit zand, kiezel en zand</td></tr>
+<tr><td><b>decanteren</b></td><td>massadichtheid</td><td>suspensie (vaste stof bezinkt); emulsie (vloeistoffen vormen laagjes)</td><td>gekookte groenten afgieten, olie van water, bezinksel uit wijn</td></tr>
+<tr><td><b>filtreren</b></td><td>deeltjesgrootte</td><td>suspensie</td><td>koffie zetten, zwembadfilter, stofzuigerfilter</td></tr>
+<tr><td><b>centrifugeren</b></td><td>massadichtheid</td><td>suspensie, emulsie (doet bestanddeel <b>versneld</b> zinken)</td><td>melk afromen, wasgoed droogzwieren, plasma uit bloed, slazwierder</td></tr>
+</tbody></table></div>
+<div class="box tip"><b class="l">Belangrijk</b>
+<ul><li>Bij decanteren blijft de stof met de <b>grootste massadichtheid</b> achter; de stof met de kleinste wordt overgegoten.</li>
+<li>Een <b>emulsie</b> kun je <b>niet filtreren</b>, enkel decanteren. Centrifugeren maakt de laagjes sneller.</li>
+<li>Na centrifugeren moet je nog <b>decanteren</b> om de lagen echt te scheiden.</li>
+<li>Een <b>slazwierder</b> = centrifugeren + filtreren (het water gaat door de gaatjes).</li></ul></div>
+
+<h3>Homogene mengsels scheiden</h3>
+<figure class="fig"><svg viewBox="0 0 900 360" role="img" aria-label="Destillatieopstelling">
+<g font-size="15">
+<path d="M190 120 V170 Q120 190 120 250 Q120 310 190 310 Q260 310 260 250 Q260 190 190 170" fill="none" class="sk" stroke-width="4"/>
+<path d="M126 262 Q130 304 190 304 Q250 304 254 262Z" fill="#b0405a" opacity=".6"/>
+<rect x="182" y="60" width="16" height="60" fill="none" class="sk" stroke-width="3"/>
+<rect x="186" y="30" width="8" height="110" rx="4" fill="#e8e8ee" stroke="#888" stroke-width="2"/>
+<circle cx="190" cy="136" r="7" fill="#d9452b"/>
+<path d="M198 100 L620 200" class="sk" stroke-width="4"/>
+<path d="M300 110 L620 186 L612 226 L292 150Z" fill="#5aa9e6" opacity=".25" stroke="#5aa9e6" stroke-width="2"/>
+<path d="M620 200 L660 214" class="sk" stroke-width="4"/>
+<path d="M664 240 L684 300 V330 H744 V300 L764 240" fill="none" class="sk" stroke-width="4"/>
+<rect x="688" y="306" width="52" height="22" fill="#f6d36a" opacity=".7"/>
+<path d="M662 216 V236" stroke="#f6d36a" stroke-width="3" stroke-dasharray="3 4"/>
+<path d="M150 330 L170 318 H210 L230 330" fill="#2f5fd0"/>
+<path d="M175 318 Q182 296 190 312 Q198 290 205 318" fill="#ff8a3d"/>
+<g class="t"><text x="10" y="200">te destilleren</text><text x="10" y="218">mengsel (wijn)</text><text x="40" y="350">bunsenbrander</text>
+<text x="210" y="40">thermometer: 78 °C</text><text x="400" y="100">liebigkoeler</text>
+<text x="560" y="256">watertoevoer</text><text x="300" y="186">waterafvoer</text>
+<text x="770" y="300">destillaat</text><text x="770" y="318">(alcohol)</text></g>
+<path d="M590 240 L604 220 M330 172 L316 146" class="sm" stroke-width="2"/>
+</g></svg><figcaption>Destilleren: de vloeistof met het <b>laagste kookpunt</b> (ethanol 78 °C) verdampt eerst, koelt af in de liebigkoeler en wordt opgevangen. Water (100 °C) blijft achter.</figcaption></figure>
+<div class="scroll"><table class="stack">
+<thead><tr><th>Techniek</th><th>Steunt op verschil in</th><th>Soort mengsel</th><th>Voorbeelden</th></tr></thead>
+<tbody>
+<tr><td><b>uitdampen</b></td><td>verdampingssnelheid</td><td>oplossing van een vaste stof in een vloeistof (de vaste stof blijft over)</td><td>zeezout uit zeewater (zoutbekkens), melk tot melkpoeder, minute soup</td></tr>
+<tr><td><b>destilleren</b></td><td>kookpunt</td><td>oplossing van een vaste stof in een vloeistof of van vloeistoffen (de vloeistof wordt opgevangen)</td><td>gedestilleerd water, sterke drank (whisky), benzine uit aardolie</td></tr>
+<tr><td><b>extraheren</b></td><td>oplosbaarheid</td><td>heterogene én homogene mengsels</td><td>thee zetten, bouillon trekken, vlekken uit kleren met zeep, geurstoffen uit bloemen, kruidenolie</td></tr>
+<tr><td><b>adsorberen</b></td><td>adsorptievermogen (vasthechting)</td><td>heterogene én homogene mengsels</td><td>actieve koolstof in een aquariumfilter, gasmasker, kleurstof uit cola, ontgeurder, silicagel</td></tr>
+</tbody></table></div>
+<div class="g2">
+<div class="box on"><b class="l">Uitdampen ↔ destilleren</b><b>Gelijkenis</b>: allebei voor homogene mengsels van een vaste stof in een vloeistof.<br><b>Verschil</b>: bij uitdampen <b>verdampt</b> de vloeistof en hou je de <b>vaste stof</b> over; bij destilleren wil je de <b>vloeistof</b> opvangen.</div>
+<div class="box on"><b class="l">Extraheren ↔ adsorberen</b><b>Extraheren</b>: een extractiemiddel (vb. warm water) <b>lost</b> één bestanddeel op en haalt het eruit. Warm water werkt beter dan koud: stoffen lossen er beter in op.<br><b>Adsorberen</b>: een adsorptiemiddel (actieve koolstof, silicagel) <b>houdt</b> een bestanddeel <b>vast</b> aan zijn oppervlak.</div>
+</div>
+<div class="box vb"><b class="l">Voorbeelden uit de oefeningen</b>
+<ul><li>Silicagel in een schoendoos = <b>adsorptiemiddel</b> dat <b>vocht</b> uit de lucht haalt.</li>
+<li>Drinkbus met actieve koolstof: haalt schadelijke stoffen uit water (adsorberen). Enkel nuttig als je geen drinkbaar water hebt.</li>
+<li>Destillatietoren van aardolie: de stof met het <b>laagste kookpunt</b> komt <b>bovenaan</b> (koud) eruit, die met het <b>hoogste kookpunt onderaan</b> (heet).</li>
+<li>Check-in proef: een bloem van filtreerpapier in kopersulfaatoplossing krijgt <b>kristallen</b>. Het mengsel is een <b>oplossing</b>; de kristallen ontstaan door <b>uitdampen</b>.</li></ul></div>
+
+<h3>Stappenplan voor een moeilijk mengsel</h3>
+<p class="text">Haal eerst het gemakkelijkste bestanddeel eruit, en kijk bij elke stap: welk soort mengsel blijft er over?</p>
+<div class="g2">
+<div class="box on"><b class="l">Zand + stenen + zout + ijzerpoeder</b>
+<ol class="steps" style="margin-top:8px">
+<li><b>zeven</b> → stenen eruit (grootst)</li>
+<li><b>magneet</b> → ijzerpoeder eruit</li>
+<li><b>water</b> toevoegen → zout lost op (extraheren)</li>
+<li><b>filtreren</b> → zand blijft op het papier</li>
+<li><b>uitdampen</b> → zout blijft over</li></ol></div>
+<div class="box on"><b class="l">Zout + olie + water</b>
+<ol class="steps" style="margin-top:8px">
+<li><b>decanteren</b> → olie eruit (rest: zoutwater)</li>
+<li><b>destilleren</b> → water wordt opgevangen, zout blijft achter</li></ol>
+<b class="l" style="margin-top:14px">Zand + suiker + spijkers</b>
+<ol class="steps" style="margin-top:8px">
+<li><b>zeven</b> → spijkers eruit</li>
+<li><b>extraheren met water + filtreren</b> → zand blijft achter, suikerwater gaat door</li>
+<li><b>uitdampen</b> → suiker blijft over</li></ol></div>
+</div>
+<div class="box val"><b class="l">Valkuil</b>Een <b>oplossing</b> (zoutwater, suikerwater) kun je <b>niet</b> filtreren of decanteren: de opgeloste deeltjes zijn te klein en zakken niet. Daarvoor heb je uitdampen of destilleren nodig.</div>
+
+<h4>Begrippen thema 1</h4>
+<dl class="beg">
+<dt>de stofeigenschap</dt><dd>eigenschap die uniek is voor de zuivere stof</dd>
+<dt>de zuivere stof</dt><dd>stof die bestaat uit enkel deeltjes van dezelfde soort</dd>
+<dt>het mengsel</dt><dd>bestaat uit meerdere soorten deeltjes</dd>
+<dt>het bestanddeel</dt><dd>stof (deeltje) van een mengsel</dd>
+<dt>het kookpunt / smeltpunt / stolpunt</dt><dd>temperatuur waarbij de stof kookt / smelt / stolt</dd>
+<dt>de massadichtheid</dt><dd>constante verhouding tussen de massa en het volume van een stof (ρ = m/V)</dd>
+<dt>de H-zin</dt><dd>zin die verwijst naar de gevaren van een stof</dd>
+<dt>de P-zin</dt><dd>zin die verwijst naar de veiligheidsaanbevelingen bij gebruik</dd>
+<dt>het gevarensymbool</dt><dd>afbeelding die de gevaren van een stof weergeeft</dd>
+<dt>de scheidingstechniek</dt><dd>methode om bestanddelen uit een mengsel af te zonderen</dd>
+</dl>
+<hr class="sep">
+</div></section>
+
+<section class="band ws" id="t2" style="padding-top:0"><div class="wrap">
+<div class="kicker">Thema 2 · Hoofdstuk 1 · p. 51–71</div>
+<h2>Krachten</h2>
+<div class="g3">
+<div class="box on"><b class="l">Grootheid</b>kracht · symbool <b>F</b></div>
+<div class="box on"><b class="l">SI-eenheid</b>newton · symbool <b>N</b></div>
+<div class="box on"><b class="l">Meettoestel</b><b>dynamometer</b> of krachtsensor</div>
+</div>
+<p class="text">Je kunt een kracht zelf <b>niet zien</b>, alleen haar <b>effecten</b>. Soorten krachten die je kent: trekkracht, duwkracht, spierkracht, <b>zwaartekracht</b> (F<sub>Z</sub>, altijd verticaal naar onderen), <b>wrijvingskracht</b> (F<sub>W</sub>), motorkracht (F<sub>M</sub>), stuwkracht, spankracht.</p>
+
+<h3>1.1 Effect van een kracht</h3>
+<p class="text">Een kracht wordt altijd uitgeoefend <b>door een voorwerp op een ander voorwerp</b>. Vb. de spieren van je hand op een blad papier; de lucht uit een rietje op een pingpongbal.</p>
+<div class="g2">
+<div class="box on"><b class="l">Statisch effect</b>de kracht verandert de <b>vorm</b>: <b>vervormen</b>.<br><span style="color:var(--mute)">vb. papier verfrommelen, een veer indrukken, in een spons knijpen, een drankflesje samendrukken, een glas breekt op de grond, een autowrak wordt samengeperst</span></div>
+<div class="box on"><b class="l">Dynamisch effect</b>de kracht verandert de <b>bewegingstoestand</b>: <b>versnellen</b>, <b>vertragen</b> of <b>van richting veranderen</b>.<br><span style="color:var(--mute)">vb. een keeper stopt een bal (vertragen), een speer wegwerpen (versnellen), een bocht met de fiets (richting), regendruppels vallen (versnellen)</span></div>
+</div>
+<div class="box on"><b class="l">Wrijvingskracht</b>De <b>wrijvingskracht</b> (F<sub>W</sub>) <b>werkt de beweging tegen</b>. Daarom komt een skateboarder tot stilstand als hij zich niet meer afduwt, en vertraagt een speer (samen met de zwaartekracht valt die naar beneden).</div>
+<div class="box val"><b class="l">Valkuil</b>Eén situatie kan <b>twee</b> effecten hebben. Een auto botst tegen een boom: de auto <b>vertraagt</b> (dynamisch) én <b>vervormt</b> (statisch).</div>
+
+<h3>1.2 Een kracht tekenen als vector</h3>
+<p class="text">Een kracht is een <b>vectoriële grootheid</b>: ze heeft niet alleen een grootte, maar ook een richting en een zin. Je stelt ze voor met een <b>vector</b> (een pijl): <b><span class="vec">F</span></b>.</p>
+<figure class="fig"><svg viewBox="0 0 900 330" role="img" aria-label="De vier kenmerken van een krachtvector">
+<g font-size="16">
+<path d="M60 280 L840 50" class="sm" stroke-width="2" stroke-dasharray="8 8"/>
+<path d="M200 239 L590 124" class="sc" stroke-width="8" stroke-linecap="round"/>
+<path d="M630 112 L586 104 L600 146Z" class="fc"/>
+<circle cx="200" cy="239" r="11" class="fbg sk" stroke-width="4"/>
+<circle cx="200" cy="239" r="5" class="t"/>
+<text x="120" y="292" class="t" font-weight="700">1 · aangrijpingspunt</text>
+<text x="120" y="312" class="tm">waar de kracht inwerkt</text>
+<text x="20" y="40" class="t" font-weight="700">2 · richting</text>
+<text x="20" y="60" class="tm">de werklijn (stippellijn):</text><path d="M130 92 L262 214" class="sm" stroke-width="1.5"/>
+<text x="20" y="80" class="tm">horizontaal, verticaal, schuin</text>
+<text x="650" y="160" class="t" font-weight="700">3 · zin = pijlpunt</text>
+<text x="650" y="180" class="tm">naar welke kant: hier</text>
+<text x="650" y="200" class="tm">naar rechtsboven</text>
+<path d="M214 268 L612 150" class="sk" stroke-width="2"/>
+<path d="M210 258 L218 278 M608 140 L616 160" class="sk" stroke-width="2"/>
+<text x="420" y="250" class="t" font-weight="700" transform="rotate(-16 420 250)">4 · grootte = lengte van de pijl</text>
+<text x="380" y="160" class="tc" font-weight="700" font-size="24">F<tspan font-size="0.65em" dx="-0.95em" dy="-0.85em">→</tspan><tspan dy="0.85em"> </tspan></text>
+</g></svg></figure>
+<div class="g2">
+<div class="box val"><b class="l">Valkuil: richting ≠ zin</b><b>Richting</b> = de lijn waarlangs de kracht werkt (horizontaal, verticaal, schuin).<br><b>Zin</b> = de kant op die lijn (naar links, rechts, boven, onder, linksboven …).<br>Een kracht naar links en een kracht naar rechts hebben dus <b>dezelfde richting</b> (horizontaal) maar een <b>tegengestelde zin</b>.</div>
+<div class="box val"><b class="l">Valkuil: <span class="vec">F</span> en F</b><b><span class="vec">F</span></b> (met pijltje) = de hele vector, met alle vier kenmerken.<br><b>F</b> (zonder pijltje) = enkel de <b>grootte</b>, vb. F = 20 N.</div>
+</div>
+
+<h4>Tekenen op schaal</h4>
+<figure class="fig"><svg viewBox="0 0 900 220" role="img" aria-label="Een kracht van 400 N getekend op schaal">
+<g class="sm" stroke-width="1" opacity=".5">
+<path d="M80 20 V200 M140 20 V200 M200 20 V200 M260 20 V200 M320 20 V200 M380 20 V200 M440 20 V200 M500 20 V200 M560 20 V200"/>
+<path d="M80 20 H560 M80 80 H560 M80 140 H560 M80 200 H560"/></g>
+<path d="M140 110 H306" class="sc" stroke-width="7"/>
+<path d="M326 110 l-24 -13 v26z" class="fc"/>
+<circle cx="140" cy="110" r="7" class="t"/>
+<text x="126" y="102" class="t" font-weight="700" font-size="16" text-anchor="end">A</text>
+<text x="230" y="96" class="tc" font-weight="700" font-size="20" text-anchor="middle">F<tspan font-size="0.65em" dx="-0.95em" dy="-0.85em">→</tspan><tspan dy="0.85em"> </tspan> (4 cm)</text>
+<path d="M620 60 H680" class="sk" stroke-width="5"/><path d="M620 52 V68 M680 52 V68" class="sk" stroke-width="2"/>
+<text x="700" y="66" class="t" font-weight="700" font-size="17">= 100 N (schaal)</text>
+<text x="620" y="120" class="t" font-size="17">F = 400 N, horizontaal,</text>
+<text x="620" y="144" class="t" font-size="17">naar rechts, in punt A</text>
+<text x="620" y="180" class="tc" font-size="17" font-weight="700">400 N : 100 N = 4 cm</text>
+</g></svg></figure>
+<div class="g2">
+<div class="box on"><b class="l">Stappen om een kracht te tekenen</b>
+<ol class="steps" style="margin-top:8px">
+<li>Duid het <b>aangrijpingspunt</b> aan met een stip.</li>
+<li>Teken de <b>werklijn</b> (richting) met een stippellijn.</li>
+<li>Bereken de <b>lengte</b>: grootte ÷ schaal.</li>
+<li>Teken vanuit het aangrijpingspunt in de juiste <b>zin</b> en zet de <b>pijlpunt</b> precies op het eindpunt.</li>
+<li>Schrijf het symbool (<span class="vec">F</span><sub>1</sub>, <span class="vec">F</span><sub>Z</sub> …) naast de pijl.</li></ol></div>
+<div class="box vb"><b class="l">Rekenvoorbeelden</b>
+<p>Schaal 1 cm = 40 N, de hond trekt met 200 N: 200 : 40 = <b>5 cm</b>.</p>
+<p>Schaal 1 cm = 200 N, kracht 1800 N: 1800 : 200 = <b>9 cm</b>.</p>
+<p>Omgekeerd: pijl van 3 cm bij schaal 1 cm = 20 N → F = 3 × 20 = <b>60 N</b>. Pijl van 2,5 cm bij 1 cm = 5 N → <b>12,5 N</b>.</p></div>
+</div>
+
+<h3>1.3 Meerdere krachten: de resultante</h3>
+<p class="text">De <b>resulterende kracht</b> of <b>resultante</b> (<span class="vec">F</span><sub>R</sub>) is één kracht die <b>hetzelfde effect</b> heeft als alle krachten samen. Je ziet altijd het effect van de resultante.</p>
+<figure class="fig"><svg viewBox="0 0 900 330" role="img" aria-label="Drie gevallen van samenstellen van krachten">
+<g font-size="15">
+<text x="20" y="30" class="tc" font-weight="700" font-size="17">A · zelfde richting en zin</text>
+<path d="M30 80 H146" class="sk" stroke-width="5"/><path d="M160 80 l-16 -9 v18z" class="t"/><text x="80" y="70" class="t" font-weight="700">F₁ = 300 N</text>
+<path d="M160 80 H226" class="sk" stroke-width="5"/><path d="M240 80 l-16 -9 v18z" class="t"/><text x="170" y="104" class="t" font-weight="700">F₂ = 200 N</text>
+<path d="M30 150 H226" class="sc" stroke-width="7"/><path d="M244 150 l-20 -11 v22z" class="fc"/><text x="30" y="180" class="tc" font-weight="700">F<tspan font-size="0.7em" dy="0.3em">R</tspan><tspan dy="-0.3em"></tspan> = F₁ + F₂ = 500 N</text>
+<text x="30" y="210" class="tm">ze versterken elkaar</text>
+
+<text x="320" y="30" class="tc" font-weight="700" font-size="17">B · zelfde richting, tegengestelde zin</text>
+<path d="M420 80 H526" class="sk" stroke-width="5"/><path d="M540 80 l-16 -9 v18z" class="t"/><text x="470" y="70" class="t" font-weight="700">F₁ = 300 N</text>
+<path d="M420 80 H354" class="sk" stroke-width="5"/><path d="M340 80 l16 -9 v18z" class="t"/><text x="330" y="104" class="t" font-weight="700">F₂ = 200 N</text>
+<circle cx="420" cy="80" r="6" class="t"/>
+<path d="M420 150 H446" class="sc" stroke-width="7"/><path d="M464 150 l-20 -11 v22z" class="fc"/><text x="340" y="180" class="tc" font-weight="700">F<tspan font-size="0.7em" dy="0.3em">R</tspan><tspan dy="-0.3em"></tspan> = F₁ − F₂ = 100 N</text>
+<text x="340" y="210" class="tm">zin van de grootste kracht</text>
+<text x="340" y="232" class="tm">even groot? dan F<tspan font-size="0.7em" dy="0.3em">R</tspan><tspan dy="-0.3em"></tspan> = 0 N</text>
+
+<text x="640" y="30" class="tc" font-weight="700" font-size="17">C · andere richting</text>
+<path d="M680 290 H824" class="sk" stroke-width="5"/><path d="M840 290 l-16 -9 v18z" class="t"/><text x="770" y="316" class="t" font-weight="700">F₁ = 400 N</text>
+<path d="M680 290 V196" class="sk" stroke-width="5"/><path d="M680 180 l-9 16 h18z" class="t"/><text x="600" y="230" class="t" font-weight="700">F₂ = 300 N</text>
+<path d="M840 290 V180 H680" class="sm" stroke-width="2" stroke-dasharray="6 6" fill="none"/>
+<path d="M680 290 L824 190" class="sc" stroke-width="7"/><path d="M840 180 l-24 4 12 16z" class="fc"/>
+<text x="744" y="222" class="tc" font-weight="700" transform="rotate(-34 744 222)">F<tspan font-size="0.7em" dy="0.3em">R</tspan><tspan dy="-0.3em"></tspan> = 500 N</text>
+<circle cx="680" cy="290" r="6" class="t"/>
+<text x="640" y="66" class="tm">diagonaal van het</text><text x="640" y="86" class="tm">parallellogram</text>
+</g></svg><figcaption>Bij C meet je de lengte van de diagonaal en reken je om met de schaal (hier 1 hokje = 100 N).</figcaption></figure>
+<div class="scroll"><table class="stack">
+<thead><tr><th>Geval</th><th>Richting F<sub>R</sub></th><th>Zin F<sub>R</sub></th><th>Grootte F<sub>R</sub></th></tr></thead>
+<tbody>
+<tr><td><b>zelfde richting en zin</b></td><td>dezelfde</td><td>dezelfde</td><td>som: F₁ + F₂</td></tr>
+<tr><td><b>zelfde richting, tegengestelde zin</b></td><td>dezelfde</td><td>zin van de grootste kracht</td><td>verschil: grootste − kleinste</td></tr>
+<tr><td><b>even groot, tegengesteld</b></td><td>–</td><td>–</td><td>F<sub>R</sub> = 0 N (vb. een appel die stil aan een draad hangt)</td></tr>
+<tr><td><b>verschillende richting</b></td><td>diagonaal van het parallellogram</td><td>volgens de diagonaal</td><td>lengte van de diagonaal × schaal</td></tr>
+</tbody></table></div>
+<div class="box vb"><b class="l">Voorbeelden uit het boek</b>
+<ul><li>Twee honden trekken samen een slee in dezelfde zin: één hond zou even hard moeten trekken als de <b>som</b> van beide.</li>
+<li>Touwtrekken: het touw beweegt in de zin van de <b>grootste</b> kracht. Trekken ze even hard: F<sub>R</sub> = 0 N.</li>
+<li>Een vrouw met twee honden aan leibanden in verschillende richtingen: ze beweegt ergens <b>tussen</b> de twee leibanden (diagonaal).</li>
+<li>Skateboard: de kracht van de weg op de wielen en de zwaartekracht heffen elkaar op (0 N); het verschil tussen duwkracht en wrijvingskracht bepaalt de beweging.</li>
+<li>Vier krachten: tel eerst telkens twee tegengestelde krachten op (verschil), en stel dan die twee resultanten samen met een parallellogram.</li></ul></div>
+<hr class="sep">
+</div></section>
+
+<section class="band ws" id="t2-2" style="padding-top:0"><div class="wrap">
+<div class="kicker">Thema 2 · Hoofdstuk 2 · p. 72–96</div>
+<h2>Kracht en beweging</h2>
+
+<h3>2.1 Rust en beweging</h3>
+<p class="text">De <b>bewegingstoestand</b> van een voorwerp is de toestand van <b>rust</b> of van <b>beweging</b>. Om dat te bepalen heb je een <b>referentiepunt</b> nodig.</p>
+<div class="g2">
+<div class="box on"><b class="l">Onthoud</b>
+<ul><li>Verandert de positie t.o.v. het referentiepunt → <b>beweging</b>.</li>
+<li>Verandert de positie t.o.v. het referentiepunt niet → <b>rust</b>.</li></ul>
+Rust en beweging zijn dus <b>relatief</b>: het hangt af van het referentiepunt.</div>
+<div class="box vb"><b class="l">Voorbeeld: in een vliegtuig</b>Ten opzichte van de mensen op de grond ben je in <b>beweging</b>. Ten opzichte van het vliegtuig en de piloot ben je in <b>rust</b>.<br>Een koppel op een bank is in rust t.o.v. de aarde, maar in beweging t.o.v. de zon (de aarde draait).</div>
+</div>
+
+<h4>Eenparig rechtlijnige beweging (ERB)</h4>
+<p class="text">Een voorwerp beweegt met een <b>constante snelheid</b> volgens een <b>rechte baan</b>. Dan legt het in <b>gelijke tijden gelijke afstanden</b> af. Er is een <b>recht evenredig verband</b> tussen afstand x en tijd t: de x(t)-grafiek is een <b>rechte door de oorsprong</b> en x/t is constant.</p>
+<div class="g2">
+<figure class="fig" style="margin:0"><svg viewBox="0 0 440 320" role="img" aria-label="x(t)-grafiek van Huang op een step">
+<g font-size="14">
+<path d="M50 280 H420 M50 280 V20" class="sk" stroke-width="2"/>
+<g class="sm" stroke-width="1" opacity=".35"><path d="M50 245 H410 M50 210 H410 M50 175 H410 M50 140 H410 M50 105 H410 M50 70 H410 M50 35 H410"/><path d="M86 280 V30 M122 280 V30 M158 280 V30 M194 280 V30 M230 280 V30 M266 280 V30 M302 280 V30 M338 280 V30 M374 280 V30 M410 280 V30"/></g>
+<polyline points="50,280 194,140 410,35" fill="none" class="sc" stroke-width="5"/>
+<circle cx="194" cy="140" r="6" class="fc"/><circle cx="410" cy="35" r="6" class="fc"/>
+<g class="tm" text-anchor="end"><text x="44" y="284">0</text><text x="44" y="144">40</text><text x="44" y="39">70</text></g>
+<g class="tm" text-anchor="middle"><text x="50" y="298">0</text><text x="194" y="298">4</text><text x="410" y="298">10</text></g>
+<text x="20" y="16" class="t" font-weight="700">x (m)</text><text x="410" y="316" class="t" font-weight="700" text-anchor="end">t (s)</text>
+<text x="100" y="180" class="tc" font-weight="700">steiler = sneller</text>
+<text x="250" y="110" class="tc" font-weight="700">minder steil</text>
+</g></svg></figure>
+<div>
+<div class="box on"><b class="l">Snelheid</b><p class="big" style="font-family:Archivo,sans-serif;font-size:28px;margin:0"><b style="color:var(--c)">v = Δx / Δt</b></p>afgelegde afstand gedeeld door de tijd · eenheid m/s of km/h</div>
+<div class="box vb"><b class="l">Voorbeeld: Huang op een step</b>Deel 1: v = (40,0 m − 0,0 m) / (4,0 s − 0,0 s) = <b>10 m/s</b><br>Deel 2: v = (70,0 m − 40,0 m) / (10,0 s − 4,0 s) = 30 m / 6 s = <b>5 m/s</b><br>In de eerste 4 s is de grafiek <b>steiler</b>: daar gaat hij sneller.</div>
+<div class="box tip"><b class="l">Handig</b>km/h → m/s: <b>÷ 3,6</b> · m/s → km/h: <b>× 3,6</b><br>vb. 36 km/h = 10 m/s</div>
+</div>
+</div>
+<div class="g2">
+<div class="box on"><b class="l">Hoe controleer je of iets een ERB is?</b>
+<ol><li>Is x/t (de snelheid) altijd <b>dezelfde</b>?</li><li>Wordt in <b>dezelfde tijdsduur</b> telkens <b>dezelfde afstand</b> afgelegd?</li></ol>
+vb. vrachtwagen: 80 km in 1 h, 240 km in 3 h, 320 km in 4 h, 400 km in 5 h, 560 km in 7 h → altijd 80 km/h → <b>ERB</b>.</div>
+<div class="box"><b class="l">ERB of niet?</b>
+<b>Ja:</b> kind op een roltrap, vliegtuig in volle vlucht.<br>
+<b>Nee:</b> wagentje in een looping (geen rechte baan, geen constante snelheid), slijpschijf (draait rond), zwemmer die baantjes trekt (keert om), schansspringer.</div>
+</div>
+
+<h3>2.2 Snelheid als vector</h3>
+<p class="text">Snelheid is, net als kracht, een <b>vectoriële grootheid</b> (<span class="vec">v</span>). Een auto die in een bocht niet aan het stuur draait, rijdt rechtdoor in dezelfde richting en zin.</p>
+<figure class="fig"><svg viewBox="0 0 900 260" role="img" aria-label="Snelheidsvector op een rechte baan en in een bocht">
+<g font-size="15">
+<path d="M20 170 H400" class="sm" stroke-width="22" stroke-linecap="round" opacity=".35"/>
+<rect x="110" y="132" width="110" height="40" rx="12" fill="#d9452b"/><rect x="130" y="118" width="64" height="22" rx="7" fill="#d9452b"/>
+<circle cx="138" cy="174" r="11" class="t"/><circle cx="196" cy="174" r="11" class="t"/>
+<circle cx="165" cy="150" r="5" fill="#fff"/>
+<path d="M165 150 H330" class="sc" stroke-width="6"/><path d="M348 150 l-20 -11 v22z" class="fc"/>
+<text x="300" y="132" class="tc" font-weight="700" font-size="20">v<tspan font-size="0.65em" dx="-0.75em" dy="-0.85em">→</tspan><tspan dy="0.85em"> </tspan></text>
+<text x="20" y="230" class="t" font-weight="700">rechte baan:</text><text x="20" y="250" class="tm">vector ligt op de baan</text>
+<path d="M500 230 Q520 60 720 50 Q840 46 880 120" class="sm" stroke-width="18" fill="none" opacity=".35" stroke-linecap="round"/>
+<circle cx="580" cy="100" r="10" fill="#d9452b"/>
+<path d="M580 100 L690 30" class="sc" stroke-width="6"/><path d="M706 20 l-23 3 11 17z" class="fc"/>
+<path d="M520 140 L640 60" class="sm" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="700" y="70" class="tc" font-weight="700" font-size="20">v<tspan font-size="0.65em" dx="-0.75em" dy="-0.85em">→</tspan><tspan dy="0.85em"> </tspan></text>
+<text x="500" y="250" class="t" font-weight="700">bocht: vector volgt de raaklijn</text>
+</g></svg></figure>
+<div class="g4">
+<div class="box on"><b class="l">Aangrijpingspunt</b>het <b>zwaartepunt</b> van het lichaam</div>
+<div class="box on"><b class="l">Richting</b>de <b>raaklijn</b> aan de gevolgde baan</div>
+<div class="box on"><b class="l">Zin</b>de <b>bewegingszin</b></div>
+<div class="box on"><b class="l">Grootte</b>de afstand afgelegd in een bepaalde tijd (lengte van de pijl)</div>
+</div>
+<div class="box on"><b class="l">Verandering van bewegingstoestand</b>Een lichaam verandert van bewegingstoestand als <b>minstens één kenmerk</b> van de snelheidsvector verandert:
+<ul><li><b>grootte</b> verandert → het lichaam <b>versnelt</b> of <b>vertraagt</b> (pijl wordt langer of korter);</li>
+<li><b>richting en zin</b> veranderen → het lichaam <b>maakt een bocht</b>.</li></ul>
+Om de bewegingstoestand te veranderen is er altijd een <b>kracht</b> nodig (vb. spierkracht op de trappers, op de rem, op het stuur).</div>
+<div class="box vb"><b class="l">Voorbeelden</b>
+<ul><li>Skydivers vlak na de sprong <b>versnellen</b>: de snelheidsvector wordt steeds <b>langer</b>.</li>
+<li>Wagen met even lange vectoren op een rechte baan → <b>ERB</b>; steeds langere vectoren → hij <b>versnelt</b>.</li>
+<li>Draaimolen: Mohit zit verder van het midden dan Kaat en gaat dus <b>sneller</b> (langere vector). De snelheidsvector verandert <b>wel</b>: de richting en zin veranderen voortdurend, de grootte blijft gelijk.</li>
+<li>Een auto haalt een stappend meisje in met een viermaal grotere snelheid: de vector van de auto is <b>vier keer zo lang</b>.</li></ul></div>
+
+<h3>2.3 Resulterende kracht en beweging</h3>
+<h4>Traagheid</h4>
+<div class="g2">
+<div class="box on"><b class="l">Onthoud</b>Elk lichaam wil zijn <b>bewegingstoestand behouden</b>. Dat is <b>traagheid</b>.<br>Hoe <b>groter de massa</b>, hoe groter de kracht moet zijn om de bewegingstoestand te veranderen, dus hoe <b>groter de traagheid</b>.</div>
+<div class="box vb"><b class="l">Voorbeelden</b>
+<ul><li>Muntstuk op een papier op een glas: trek het papier snel weg, het muntstuk <b>valt in het glas</b> (het bleef in rust).</li>
+<li>Knikkers op een wagentje dat tegen een obstakel botst: de knikkers <b>vliegen verder</b> (ze wilden in beweging blijven).</li>
+<li>Check-in: moer in een ballon blijft <b>ronddraaien</b> als je stopt.</li>
+<li>Een vrachtwagen (grote massa) heeft een <b>grotere traagheid</b> dan een auto: hij vertrekt trager en heeft een langere remafstand.</li></ul></div>
+</div>
+
+<h4>De eerste en tweede wet van Newton</h4>
+<figure class="fig"><svg viewBox="0 0 900 470" role="img" aria-label="Bus met motorkracht en wrijvingskracht in vier situaties">
+<g font-size="15">
+<g id="bus-rows"></g>
+</g></svg></figure>
+<div class="g2">
+<div class="box on"><b class="l">Eerste wet van Newton (traagheidsbeginsel)</b>Als de resulterende kracht <b>F<sub>R</sub> = 0 N</b>, dan <b>behoudt</b> het voorwerp zijn bewegingstoestand:
+<ul><li>is het in <b>rust</b> → het blijft in rust (vb. een stilstaande bus: F<sub>Z</sub> en de kracht van de weg zijn even groot en tegengesteld);</li>
+<li>is het in <b>beweging</b> → het blijft bewegen met een <b>constante snelheid</b> in dezelfde richting en zin (ERB).</li></ul>
+De chauffeur houdt de snelheid constant door <b>gas te blijven geven</b>, zodat de motorkracht even groot blijft als de wrijvingskracht.</div>
+<div class="box on"><b class="l">Tweede wet van Newton</b>Als <b>F<sub>R</sub> ≠ 0 N</b>, dan <b>verandert</b> de bewegingstoestand:
+<ul><li>F<sub>R</sub> heeft <b>dezelfde richting en zin</b> als <span class="vec">v</span> → het lichaam <b>versnelt</b>;</li>
+<li>F<sub>R</sub> heeft dezelfde richting maar <b>tegengestelde zin</b> → het lichaam <b>vertraagt</b>;</li>
+<li>F<sub>R</sub> staat <b>loodrecht</b> op <span class="vec">v</span> → het lichaam <b>verandert van richting</b> (bocht).</li></ul></div>
+</div>
+
+<h4>Wat voel je als passagier? (traagheid)</h4>
+<div class="scroll"><table class="stack">
+<thead><tr><th>De bus …</th><th>Jij …</th><th>Waarom</th></tr></thead>
+<tbody>
+<tr><td>staat stil of rijdt aan constante snelheid</td><td>staat <b>rechtop</b></td><td>F<sub>R</sub> = 0 N, niets verandert</td></tr>
+<tr><td><b>versnelt</b> (plots gas)</td><td>leunt naar <b>achteren</b>, wordt tegen de rugleuning geduwd</td><td>je lichaam wil zijn snelheid behouden</td></tr>
+<tr><td><b>vertraagt</b> (remt)</td><td>leunt naar <b>voren</b></td><td>je lichaam wil in beweging blijven</td></tr>
+<tr><td>maakt een bocht naar <b>links</b></td><td>leunt naar <b>rechts</b> (rechterraam)</td><td>je lichaam wil rechtdoor blijven gaan</td></tr>
+<tr><td>maakt een bocht naar <b>rechts</b></td><td>leunt naar <b>links</b> (linkerraam)</td><td>idem</td></tr>
+</tbody></table></div>
+<div class="box vb"><b class="l">Meer voorbeelden van F<sub>R</sub></b>
+<ul><li>Lore houdt haar boekentas stil: zwaartekracht en spierkracht, F<sub>R</sub> = 0 N → <b>rust</b>.</li>
+<li>Een steen valt uit een hijskraan, een skiër glijdt van een helling: F<sub>R</sub> ≠ 0 N → <b>versnelde beweging</b>.</li>
+<li>Een zwaan of een watervliegtuig landt op het water: F<sub>R</sub> ≠ 0 N, tegen de beweging in → <b>vertraagde beweging</b>.</li>
+<li>Raket stijgt: stuwkracht <b>groter</b> dan zwaartekracht, zelfde richting, tegengestelde zin; F<sub>R</sub> = verschil → <b>versnelt</b>.</li>
+<li>Duiker die zweeft: opwaartse stuwkracht = zwaartekracht, F<sub>R</sub> = 0 N → in rust of constante snelheid.</li>
+<li>Motorcrosser vliegt na een botsing met <b>dezelfde snelheid</b> vooruit: voorbeeld van de <b>eerste</b> wet van Newton.</li>
+<li>Thalia laat de draaimolen los: ze vliegt <b>rechtdoor langs de raaklijn</b> weg (traagheidsbeginsel).</li></ul></div>
+
+<h4>Verkeersveiligheid</h4>
+<p class="text"><b>Stopafstand = reactieafstand + remafstand.</b> De <b>reactietijd</b> (tijd tussen zien en remmen) is bij elke snelheid ongeveer <b>1 seconde</b>. Bij een hogere snelheid leg je in die seconde meer af, en heb je ook een veel langere remafstand.</p>
+<div class="bars" id="stop"></div>
+<div style="display:flex;gap:18px;flex-wrap:wrap;font-size:15px;margin-top:6px"><span><i style="display:inline-block;width:14px;height:14px;border-radius:3px;background:#f2b632;vertical-align:-2px"></i> reactieafstand</span><span><i style="display:inline-block;width:14px;height:14px;border-radius:3px;background:var(--c);vertical-align:-2px"></i> remafstand</span></div>
+<div class="g2">
+<div class="box on"><b class="l">Veiligheidsgordel</b>Bij een frontale botsing of plots remmen word je door de <b>traagheid</b> naar voren geslingerd. De gordel houdt je tegen zodat je niet tegen de voorruit vliegt. Ook <b>losse spullen</b> vliegen naar voren.</div>
+<div class="box on"><b class="l">Whiplash en hoofdsteun</b>Wordt je auto <b>van achteren</b> aangereden, dan versnelt de auto maar wil je hoofd in rust blijven: het wordt naar achteren geslingerd. De <b>hoofdsteun</b> vangt dat op.</div>
+<div class="box on"><b class="l">Aquaplaning</b>Bij een zeer nat wegdek en hoge snelheid vormt zich een laagje water tussen band en weg. Er is bijna <b>geen wrijving</b> meer en de auto slipt.</div>
+<div class="box on"><b class="l">Tweesecondenregel</b>Hou minstens 2 seconden afstand. Bij een <b>nat wegdek</b> is de wrijving kleiner en de remafstand groter: hou meer afstand. Vrachtwagens: grotere massa → grotere traagheid → grotere remafstand.</div>
+</div>
+
+<h4>Begrippen thema 2</h4>
+<dl class="beg">
+<dt>kracht F (N)</dt><dd>oorzaak van vervorming (statisch) of verandering van bewegingstoestand (dynamisch)</dd>
+<dt>vector</dt><dd>pijl met aangrijpingspunt, richting, zin en grootte</dd>
+<dt>resultante F<sub>R</sub></dt><dd>één kracht met hetzelfde effect als alle krachten samen</dd>
+<dt>referentiepunt</dt><dd>punt ten opzichte waarvan je rust of beweging bepaalt</dd>
+<dt>ERB</dt><dd>beweging volgens een rechte baan met constante snelheid</dd>
+<dt>bewegingstoestand</dt><dd>toestand van rust of beweging (met een bepaalde snelheidsvector)</dd>
+<dt>traagheid</dt><dd>elk lichaam wil zijn bewegingstoestand behouden; groter bij grotere massa</dd>
+<dt>1ste wet van Newton</dt><dd>F<sub>R</sub> = 0 N → bewegingstoestand blijft gelijk</dd>
+<dt>2de wet van Newton</dt><dd>F<sub>R</sub> ≠ 0 N → versnellen, vertragen of van richting veranderen</dd>
+</dl>
+</div></section>
+
+<section class="band" id="laatste" style="background:var(--card)"><div class="wrap">
+<h2>De avond voor het examen</h2>
+<p class="text">Geen nieuwe leerstof meer. Lees deze lijst rustig door: als je bij elk punt het verhaal kunt vertellen, ben je klaar.</p>
+<div class="g2">
+<div class="box on" style="--c:var(--h);--cs:var(--hs);background:var(--bg)"><b class="l">Geschiedenis</b>
+<ul>
+<li>Periodes en scharnierjaren: 3500 v.C. · 800 v.C. · 500 · 1500 · 1800 · 1945</li>
+<li>Jaartal → eeuw: ÷ 100, naar boven afronden</li>
+<li>Bron/werk · primair/secundair · geschreven/ongeschreven</li>
+<li>Bruikbaar ≠ betrouwbaar; primair is niet altijd betrouwbaar</li>
+<li>SPEC: sociaal, politiek, economisch, cultureel</li>
+<li>Scharnierdata 380, 410, 476 en 1450, 1492, 1517</li>
+<li>Karel de Grote 768–814: centralisatie, graven/hertogen, oorlogsbuit, zendgraven</li>
+<li>Kerk: macht van God, geestelijken schrijven, kroning 25/12/800 door paus Leo III</li>
+<li>843: erfrecht → drie rijken; Vikingen → decentralisatie</li>
+<li>Drie standen: adel (strijden), clerus (bidden), derde stand (werken); wil van God</li>
+<li>Landbouwdomein A–H, horigen: grond heer, karweien, belastingen</li>
+<li>Tweeslag (1/2 braak) → drieslag (1/3 braak), keerploeg, ontginningen</li>
+<li>Vikingen 750–1100: maritiem, slaven, ambachten, twee beelden</li>
+<li><b>Atlas meenemen!</b></li>
+</ul></div>
+<div class="box on" style="--c:var(--w);--cs:var(--ws);background:var(--bg)"><b class="l">Wetenschappen</b>
+<ul>
+<li>Zuivere stof ↔ mengsel ↔ bestanddeel</li>
+<li>Stofeigenschappen (niet: massa, volume, vorm, temperatuur)</li>
+<li>Faseovergangen + afkoel-/opwarmcurve met plateaus</li>
+<li>ρ = m / V; drijven, zweven, zinken</li>
+<li>H-zin = gevaar, P-zin = voorzorg, 9 gevarensymbolen</li>
+<li>Heterogeen: grof, suspensie, emulsie, rook, nevel, schuim</li>
+<li>Homogeen: oplossing, legering, gasmengsel</li>
+<li>Zeven (grootte), decanteren (ρ), filtreren (grootte), centrifugeren (ρ)</li>
+<li>Uitdampen (verdampingssnelheid), destilleren (kookpunt), extraheren (oplosbaarheid), adsorberen (vasthechting)</li>
+<li>Statisch / dynamisch effect</li>
+<li>Vector: aangrijpingspunt, richting, zin, grootte; tekenen op schaal</li>
+<li>Resultante: som, verschil, parallellogram</li>
+<li>Referentiepunt, ERB, v = Δx/Δt</li>
+<li>Traagheid, 1ste en 2de wet van Newton, stopafstand</li>
+</ul></div>
+</div>
+</div></section>
+
+<footer class="band"><div class="wrap">
+<p style="font-family:Archivo,sans-serif;font-size:22px;color:#fff;margin-bottom:6px">Veel succes!</p>
+<p>Samengevat uit je cursus: Epic 3 (H0–H2) en het leerboek natuurwetenschappen thema 1 en 2, met de leertips en begrippenlijst van je leerkracht. Twijfel je over iets, kijk dan in je boek op de vermelde pagina.</p>
+</div></footer>
+
+<script>
+{
+const NS='http://www.w3.org/2000/svg';
+/* deeltjesmodel */
+const pm=document.getElementById('pm');
+if(pm){
+  const boxes=[
+    {x:20,t:'zuivere stof (water)',k:[0]},
+    {x:320,t:'mengsel (suikerwater)',k:[0,1]},
+    {x:620,t:'gasmengsel (lucht)',k:[2,3],gas:true}];
+  const col=['#3d8fe0','#f2a33a','#4bb38a','#d9452b'];
+  let s='';
+  boxes.forEach((b,bi)=>{
+    s+=`<rect x="${b.x}" y="10" width="260" height="200" rx="16" class="fcard" stroke="currentColor" stroke-opacity=".15"/>`;
+    let n=0;
+    for(let r=0;r<(b.gas?4:6);r++)for(let c=0;c<(b.gas?5:8);c++){
+      const jit=((r*7+c*13+bi*5)%5)-2;
+      const x=b.gas? b.x+34+c*48+((r%2)*16)+jit*3 : b.x+30+c*29+jit;
+      const y=b.gas? 40+r*44+jit*2 : 34+r*29+((c*3+r)%3);
+      let k=b.k[0];
+      if(b.k.length>1){k=((r*8+c)*5+bi)%(b.gas?5:7)===0?b.k[1]:b.k[0]; if(b.gas&&((r+c)%5===2))k=b.k[1];}
+      s+=`<circle cx="${x}" cy="${y}" r="${b.gas?10:11}" fill="${col[k]}"/>`;n++;
+    }
+    s+=`<text x="${b.x+130}" y="240" text-anchor="middle" class="t" font-weight="700" font-size="17">${b.t}</text>`;
+  });
+  pm.innerHTML=s;
+}
+/* gevarensymbolen */
+const hz=document.getElementById('hz');
+if(hz){
+  const k='#17171c';
+  const P=[
+   ['explosief',`<circle cx="50" cy="60" r="9" fill="${k}"/><g stroke="${k}" stroke-width="4" stroke-linecap="round"><path d="M50 44V34M62 50l7-7M38 50l-7-7M66 60h9M34 60h-9M62 70l6 6M38 70l-6 6"/></g><rect x="56" y="28" width="6" height="6" fill="${k}" transform="rotate(20 59 31)"/><rect x="30" y="36" width="5" height="5" fill="${k}"/>`],
+   ['ontvlambaar',`<path d="M50 26C61 40 66 50 62 62C59 71 54 74 50 74C41 74 36 67 36 59C36 51 42 47 44 39C47 47 50 49 52 45C54 39 51 33 50 26Z" fill="${k}"/><rect x="33" y="77" width="34" height="4" fill="${k}"/>`],
+   ['brandbevorderend',`<circle cx="50" cy="64" r="11" fill="none" stroke="${k}" stroke-width="5"/><path d="M50 28C57 37 60 44 57 51C55 55 52 56 50 56C45 56 42 52 42 48C42 43 46 41 47 36C49 41 51 42 52 40C53 36 51 32 50 28Z" fill="${k}"/><rect x="34" y="78" width="32" height="4" fill="${k}"/>`],
+   ['gassen onder druk',`<rect x="28" y="50" width="40" height="18" rx="9" fill="${k}"/><rect x="68" y="55" width="7" height="8" fill="${k}"/><rect x="74" y="52" width="4" height="14" fill="${k}"/>`],
+   ['bijtend',`<g fill="${k}"><rect x="30" y="28" width="9" height="20" transform="rotate(-35 34 38)"/><rect x="58" y="28" width="9" height="20" transform="rotate(35 62 38)"/><circle cx="40" cy="54" r="2.5"/><circle cx="60" cy="54" r="2.5"/><path d="M28 64h20v4H28z"/><path d="M54 62q8-3 16 2v6H54z"/><rect x="24" y="72" width="52" height="5"/></g>`],
+   ['giftig',`<g fill="${k}"><circle cx="50" cy="44" r="12"/><rect x="44" y="52" width="12" height="9" rx="2"/></g><g fill="#fff"><circle cx="45" cy="43" r="3.5"/><circle cx="55" cy="43" r="3.5"/></g><g stroke="${k}" stroke-width="4" stroke-linecap="round"><path d="M34 63L66 77M66 63L34 77"/></g>`],
+   ['irriterend',`<rect x="45.5" y="28" width="9" height="32" rx="3" fill="${k}"/><circle cx="50" cy="69" r="5" fill="${k}"/>`],
+   ['schadelijk voor de gezondheid',`<circle cx="50" cy="34" r="8" fill="${k}"/><path d="M32 78Q32 46 50 46Q68 46 68 78Z" fill="${k}"/><path d="M50 52l3 7 7 0-6 4 2 7-6-4-6 4 2-7-6-4 7 0z" fill="#fff"/>`],
+   ['milieugevaarlijk',`<g stroke="${k}" stroke-width="3.5" stroke-linecap="round" fill="none"><path d="M36 72V36M36 46l-8-8M36 52l9-9M36 60l-7-5"/><path d="M26 72h48"/></g><path d="M50 62q10-8 20 0q-10 8-20 0z M70 62l6-5v10z" fill="${k}"/>`]
+  ];
+  hz.innerHTML=P.map(p=>`<div><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 5L95 50L50 95L5 50Z" fill="#fff" stroke="#d6232a" stroke-width="7" stroke-linejoin="round"/>${p[1]}</svg>${p[0]}</div>`).join('');
+}
+/* bus en wetten van Newton */
+const br=document.getElementById('bus-rows');
+if(br){
+  const rows=[
+    {t:'gelijke krachten',sub:'F_R = 0 N → constante snelheid (1ste wet)',m:70,w:70,r:0},
+    {t:'chauffeur geeft gas',sub:'F_R in de zin van v → versnelt',m:110,w:60,r:50},
+    {t:'chauffeur lost het gas',sub:'F_R tegen v in → vertraagt',m:30,w:80,r:-50},
+    {t:'chauffeur draait aan het stuur',sub:'F_R loodrecht op v → bocht',m:70,w:70,r:0,up:true}];
+  const a=(x1,y1,x2,y2,c)=>{const an=Math.atan2(y2-y1,x2-x1),L=14;
+    const p1=[x2-L*Math.cos(an-0.45),y2-L*Math.sin(an-0.45)],p2=[x2-L*Math.cos(an+0.45),y2-L*Math.sin(an+0.45)];
+    return `<path d="M${x1} ${y1}L${x2} ${y2}" stroke="${c}" stroke-width="5" stroke-linecap="round"/><path d="M${x2} ${y2}L${p1[0]} ${p1[1]}L${p2[0]} ${p2[1]}Z" fill="${c}"/>`;};
+  const ink='var(--ink)',mu='var(--mute)',fr='#e0452a',vc='var(--c)';
+  br.innerHTML=rows.map((r,i)=>{
+    const y=12+i*114,cx=560,cy=y+52;
+    let s=`<rect x="0" y="${y}" width="900" height="104" rx="14" class="fcard"/>`;
+    s+=`<text x="18" y="${y+38}" class="t" font-weight="700" font-size="17">${r.t}</text><text x="18" y="${y+64}" class="tm">${r.sub.replace('F_R','F<tspan font-size="11" dy="3">R</tspan><tspan dy="-3"></tspan>')}</text>`;
+    s+=`<rect x="${cx-60}" y="${y+26}" width="120" height="46" rx="10" fill="#f2b632"/><rect x="${cx+28}" y="${y+32}" width="26" height="16" rx="3" fill="#cfe8ff"/><circle cx="${cx-34}" cy="${y+74}" r="10" fill="#17171c"/><circle cx="${cx+34}" cy="${y+74}" r="10" fill="#17171c"/><circle cx="${cx}" cy="${cy}" r="4" fill="#17171c"/>`;
+    s+=a(cx+64,cy+6,cx+64+r.m*1.3,cy+6,ink)+`<text x="${cx+70+r.m*1.3}" y="${cy+12}" class="t" font-weight="700">F<tspan font-size="11" dy="3">M</tspan></text>`;
+    s+=a(cx-64,cy+6,cx-64-r.w*1.3,cy+6,mu)+`<text x="${cx-100-r.w*1.3}" y="${cy+12}" class="tm" font-weight="700">F<tspan font-size="11" dy="3">W</tspan></text>`;
+    if(r.up){s+=a(cx,y+24,cx,y+2,fr)+`<text x="${cx+8}" y="${y+16}" fill="${fr}" font-weight="700">F<tspan font-size="11" dy="3">R</tspan></text>`;}
+    else if(r.r){const x2=cx+(r.r>0?60+r.r:-60+r.r);s+=a(r.r>0?cx+60:cx-60,y+16,x2,y+16,fr)+`<text x="${(r.r>0?cx+60:cx-60)+(r.r>0?4:-30)}" y="${y+10}" fill="${fr}" font-weight="700">F<tspan font-size="11" dy="3">R</tspan></text>`;}
+    else s+=`<text x="${cx}" y="${y+18}" text-anchor="middle" fill="${fr}" font-weight="700">F<tspan font-size="11" dy="3">R</tspan><tspan dy="-3"> = 0 N</tspan></text>`;
+    return s;}).join('')+`<text x="18" y="470" class="tm" font-size="14">F<tspan font-size="10" dy="3">M</tspan><tspan dy="-3"> = motorkracht (vooruit), F</tspan><tspan font-size="10" dy="3">W</tspan><tspan dy="-3"> = wrijvingskracht (achteruit), rood = resultante. De bus rijdt naar rechts.</tspan></text>`;
+  br.parentNode.parentNode.setAttribute('viewBox','0 0 900 480');
+}
+/* stopafstand */
+const st=document.getElementById('stop');
+if(st){
+  const d=[[30,8,5],[50,14,13],[70,20,25],[90,25,42],[120,33,74],[140,39,101]];
+  const mx=140;
+  st.innerHTML=d.map(r=>`<div class="r"><b>${r[0]} km/h</b><div class="b" style="width:${(r[1]+r[2])/mx*100}%"><i style="width:${r[1]/(r[1]+r[2])*100}%;background:#f2b632"></i><i style="flex:1;background:var(--c)"></i></div><span><b>${r[1]+r[2]} m</b></span></div>`).join('');
+  st.closest('section').style.setProperty('--c','var(--w)');
+}
+}
+</script>
+</body>
+</html>
